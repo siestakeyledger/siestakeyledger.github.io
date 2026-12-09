@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "v1.5",
-  "as_of_long": "December 8, 2026",
+  "version": "v1.6",
+  "as_of_long": "December 9, 2026",
   "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Every row cites the public record behind its claim and carries an evidence grade. Start with the What's Happening tab.",
   "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger draws only on public records.",
   "cover_principle": "Record what the public record shows, grade it, and name the record that would close each open question. Open questions are pursued as public records requests under Chapter 119, Florida Statutes.",
@@ -1146,10 +1146,16 @@
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "FEMA-PA",
-   "as_of": "2026-08-24",
-   "notes": "Countywide FEMA/FDEM figures now primary-source cited (Your Observer 7/9/2026 disaster-funds briefing table). Island share still not published \u2014 request FEMA project worksheets from Emergency Services Recovery and classify by Category A-G.",
+   "as_of": "2026-12-09",
+   "notes": "Siesta Key-specific FEMA project (records released Dec. 8, 2026): 811638 South Siesta Key Beach (engineered beach) renourishment, Large, Pending environmental (EHP) review; net cost $5,143,562.03 including $670,172.03 hazard mitigation; federal share 75% ($3,857,671.53), non-federal $1,285,890.50. Countywide debris projects 810987 ($264,365.88 federal, obligated May 15, 2026) and 810988 ($389,887.28, obligated Jan. 31, 2026) are not island-allocated. Countywide FEMA/FDEM figures now primary-source cited (Your Observer 7/9/2026 disaster-funds briefing table). Island share still not published \u2014 request FEMA project worksheets from Emergency Services Recovery and classify by Category A-G.",
    "atwell": "outside",
    "sources": [
+    {
+     "label": "FEMA project reports, DR-4828 (Helene): 811638 South Siesta Key Beach renourishment; 810987 and 810988 countywide debris",
+     "url": null,
+     "date": "2026-12-08",
+     "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
+    },
     {
      "label": "Your Observer \u2014 Sarasota County awaits FEMA funds",
      "url": "https://www.yourobserver.com/news/2026/jul/09/sarasota-county-awaits-fema-funds/",
@@ -1169,10 +1175,16 @@
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "FEMA-PA",
-   "as_of": "2026-08-24",
-   "notes": "Countywide FEMA/FDEM figures and 140-project count now primary-source cited (Your Observer 7/9/2026 disaster-funds briefing table). Island share still not published \u2014 request FEMA project worksheets and classify by Category A-G.",
+   "as_of": "2026-12-09",
+   "notes": "Siesta Key-specific FEMA projects (records released Dec. 8, 2026): 950805 South Siesta Key Beach Restoration, Large, Pending EHP review, net $4,462,503 (federal 75%, $3,346,877.25); 950849 Beach Accesses #1, #12 and historical marker, obligated Oct. 22, 2026, net $39,755.90 (federal $29,816.93); 950851 Beach Access #7 building, Pending EHP review, net $71,127.54 after a $21,184.85 flood-insurance reduction (federal $53,345.66); 950848 Beach Accesses #2-#10 and Givens St. concession, 957797 Siesta Key Beach facilities (948 Beach Rd.), 1065249 Siesta Key Beach restroom and 957895 lifeguard towers, all at an early stage with no cost yet. Countywide FEMA/FDEM figures and 140-project count now primary-source cited (Your Observer 7/9/2026 disaster-funds briefing table). Island share still not published \u2014 request FEMA project worksheets and classify by Category A-G.",
    "atwell": "outside",
    "sources": [
+    {
+     "label": "FEMA project reports, DR-4834 (Milton): 950805, 950849, 950851, 950848, 957797, 1065249, 957895 (Siesta Key sites) and countywide debris projects",
+     "url": null,
+     "date": "2026-12-08",
+     "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
+    },
     {
      "label": "Your Observer \u2014 Sarasota County awaits FEMA funds",
      "url": "https://www.yourobserver.com/news/2026/jul/09/sarasota-county-awaits-fema-funds/",
@@ -1186,16 +1198,22 @@
    "silo": "H",
    "owner": "Emergency Services / Recovery",
    "project": "FEMA countywide debris obligation (Nov 2024)",
-   "amount": "$38.18M countywide (UNVERIFIED \u2014 request PW directly)",
-   "grade": "HELD",
-   "status": "Not island-allocated in the obligation letter",
+   "amount": "$38,181,120 countywide, 100% federal (Milton expedited debris, FEMA projects 761062 and 761067)",
+   "grade": "GOOD-VERIFIED",
+   "status": "Obligated Oct. 31, 2024; countywide, not island-allocated",
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "FEMA-PA",
-   "as_of": "2026-08-12",
-   "notes": "Audit 8/24/2026 caveat: $38.18M is staff-cited but the standalone Nov 2024 obligation letter is not publicly posted. Records request for the FEMA project worksheet directly from Emergency Services Recovery. Countywide Cat A obligations to Sarasota County = $173.89M across 176 projects (disasterdata.io / OpenFEMA); statewide Milton Cat A = $337.9M as of March 2025.",
+   "as_of": "2026-12-09",
+   "notes": "Verified Dec. 8, 2026 from FEMA project reports released by the County: 761062 (Expedited Debris, $35,819,200) plus 761067 (Expedited Debris Removal, Sand, $2,361,920) = $38,181,120, matching the $38.18M figure. Both obligated Oct. 31, 2024 at 100% federal share. A further Milton debris project, 765756 (Countywide PPDR, $3,054,539.64), was obligated Nov. 20, 2026; 765777 (Countywide CPDR) is pending large-project review. Debris work is countywide; the reports do not split it by island. Audit 8/24/2026 caveat: $38.18M is staff-cited but the standalone Nov 2024 obligation letter is not publicly posted. Records request for the FEMA project worksheet directly from Emergency Services Recovery. Countywide Cat A obligations to Sarasota County = $173.89M across 176 projects (disasterdata.io / OpenFEMA); statewide Milton Cat A = $337.9M as of March 2025.",
    "atwell": "outside",
    "sources": [
+    {
+     "label": "FEMA project reports 761062 ($35,819,200) and 761067 ($2,361,920), DR-4834 expedited debris removal, both obligated Oct. 31, 2024 at 100% federal share, with County debris cost spreadsheets",
+     "url": null,
+     "date": "2026-12-08",
+     "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
+    },
     {
      "label": "FEMA.gov \u2014 Additional $114M debris-removal obligation for Florida",
      "url": "https://www.fema.gov/press-release/20241203/fema-approves-additional-114-million-debris-removal-following-floridas",
@@ -2664,11 +2682,11 @@
    ],
    "owner": "Emergency Services / Recovery",
    "claim": "Hurricane Helene (DR-4828) SK island share",
-   "reason": "Island allocation not published",
+   "reason": "Answered Dec. 8, 2026 (PRR-2026-10879): FEMA project reports released; Siesta Key-specific project 811638 (South Siesta Key Beach renourishment) added to R31. Countywide debris projects are not split by island.",
    "request": "Public records request: provide DR-4828 PW-level Cat A\u2013G project worksheets identifying SK-island scope.",
    "custodian": "Emergency Services records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10879"
+   "status": "resolved",
+   "county_request": "PRR-2026-10879 (answered Dec. 8, 2026)"
   },
   {
    "id": "GR-32",
@@ -2677,11 +2695,11 @@
    ],
    "owner": "Emergency Services / Recovery",
    "claim": "Hurricane Milton (DR-4834) SK island share",
-   "reason": "Island allocation not published",
+   "reason": "Answered Dec. 8, 2026 (PRR-2026-10879): eleven FEMA project reports released; seven Siesta Key-specific projects added to R32.",
    "request": "Public records request: provide DR-4834 PW-level Cat A\u2013G project worksheets identifying SK-island scope.",
    "custodian": "Emergency Services records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10879"
+   "status": "resolved",
+   "county_request": "PRR-2026-10879 (answered Dec. 8, 2026)"
   },
   {
    "id": "GR-33",
@@ -2690,11 +2708,11 @@
    ],
    "owner": "Emergency Services / Recovery",
    "claim": "FEMA countywide debris obligation (Nov 2024) reconciliation",
-   "reason": "Ledger cited $38.18M; FEMA press releases document $115M (11/15) + $114M (12/3)",
+   "reason": "Answered Dec. 8, 2026 (PRR-2026-10879): FEMA project reports 761062 and 761067 total $38,181,120, confirming $38.18M; debris cost spreadsheets also released. R33 now Good-Verified.",
    "request": "Public records request: provide records reconciling the specific FEMA PW obligation(s) and the SK-island share.",
    "custodian": "Emergency Services records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10879"
+   "status": "resolved",
+   "county_request": "PRR-2026-10879 (answered Dec. 8, 2026)"
   },
   {
    "id": "GR-22",
@@ -2703,10 +2721,10 @@
    ],
    "owner": "Office of Financial Management",
    "claim": "Village PID FY27: $189,995 levy vs. $515,799 fund spending; replaces SKVMC ~$275K figure",
-   "reason": "County packet shows spending above the levy; reserve or carryforward source not shown",
+   "reason": "Partly answered Dec. 8, 2026 (PRR-2026-10884): the County says it is not the custodian of the beginning fund balance and refers that part to the Clerk of the Circuit Court and County Comptroller. Revenue, expenditure and reserve detail still in process.",
    "request": "Public records request: FY27 Siesta Key Village PID fund summary showing beginning fund balance, revenue by source, expenditures by category and reserve.",
-   "custodian": "Office of Financial Management records custodian",
-   "status": "requested",
+   "custodian": "Office of Financial Management; beginning fund balance: Clerk of the Circuit Court and County Comptroller",
+   "status": "partial",
    "county_request": "PRR-2026-10884"
   },
   {
@@ -2917,10 +2935,10 @@
    ],
    "owner": "Emergency Services / Recovery",
    "claim": "Island share of FEMA PA obligations announced Oct. 22 and Nov. 23, 2026",
-   "reason": "FEMA releases list countywide projects with no SK mention",
+   "reason": "Partly answered Dec. 8, 2026 (PRR-2026-10879): the Office of Financial Management said no projects were obligated on Oct. 22 or Nov. 23, 2026, but released FEMA reports show project 950849 (Siesta Key beach accesses) obligated Oct. 22, 2026 and countywide debris project 765756 obligated Nov. 20, 2026. Still open: reconciling the County answer with the FEMA reports.",
    "request": "Public records request: project worksheets for FEMA PA obligations Oct.-Nov. 2026, identifying any SK sites.",
    "custodian": "Emergency Services records custodian",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10879"
   },
   {
@@ -3033,6 +3051,12 @@
   }
  ],
  "changes": [
+  {
+   "id": "CL-022",
+   "date": "2026-12-09",
+   "change": "FEMA project reports released by the County (PRR-2026-10879, Dec. 8, 2026): R33 confirmed at $38,181,120 (projects 761062 and 761067) and raised to Good-Verified; Siesta Key-specific FEMA projects added to R31 and R32. GR-31, GR-32 and GR-33 answered; GR-N15 partly answered with a noted conflict. GR-22 partly answered (beginning fund balance referred to the Clerk and Comptroller).",
+   "rows": "R31, R32, R33; GR-31, GR-32, GR-33, GR-N15, GR-22"
+  },
   {
    "id": "CL-021",
    "date": "2026-12-08",
