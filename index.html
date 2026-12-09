@@ -6,7 +6,7 @@
 <title>Siesta Key Project Ledger</title>
 <meta name="description" content="An independent public record of what is happening on and for Siesta Key: projects, amounts, status, funding and open questions, each graded and sourced.">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://siestakeyledger.goatcounter.com; connect-src https://siestakeyledger.goatcounter.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -275,7 +275,7 @@ function renderRest() {
       <li><b>One-way only.</b> The site has no comments, forms, accounts or message boards, and accepts no submissions. It cannot be used for discussion among Task Force members or anyone else.</li>
       <li><b>Public records only.</b> Every entry comes from a public record or published report, and its sources are listed and linked. County documents are linked at their source, not copied here.</li>
       <li><b>Facts, not opinions.</b> Entries report what the record shows, with an evidence grade and an as-of date. Where the record is silent, the ledger names the record that would answer the question.</li>
-      <li><b>No tracking.</b> No cookies, analytics, advertising or third-party scripts. The site loads nothing from other servers.</li>
+      <li><b>No tracking.</b> No cookies, advertising, accounts or personal data. The site keeps an anonymous count of page views with GoatCounter, an open-source counter that sets no cookies and does not store IP addresses or identify visitors. The counter script is served from this site; only the anonymous count is sent to GoatCounter.</li>
       <li><b>Corrections are logged.</b> Corrections need a source, are applied only after checking the record, and every change appears in the Change log.</li>
       <li><b>Not affiliated.</b> Not a Sarasota County, Task Force or company publication, and not legal, financial or engineering advice.</li>
     </ul>
@@ -315,5 +315,6 @@ Promise.resolve(JSON.parse(document.getElementById('ledger-data').textContent)).
   if (h.startsWith('row-')) openRow(h.slice(4)); else if (document.getElementById(h)) showTab(h, false);
 }).catch(() => { $('#happening').innerHTML = '<div class="empty">The ledger data could not be loaded. Please refresh the page.</div>'; });
 </script>
+<script data-goatcounter="https://siestakeyledger.goatcounter.com/count" async src="count.js"></script>
 </body>
 </html>
