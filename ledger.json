@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "v1.6",
-  "as_of_long": "December 9, 2026",
+  "version": "v1.7",
+  "as_of_long": "December 10, 2026",
   "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Every row cites the public record behind its claim and carries an evidence grade. Start with the What's Happening tab.",
   "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger draws only on public records.",
   "cover_principle": "Record what the public record shows, grade it, and name the record that would close each open question. Open questions are pursued as public records requests under Chapter 119, Florida Statutes.",
@@ -59,6 +59,30 @@
    ]
   ],
   "motions_intro": "Motions recorded in the Task Force's posted minutes, July 17 to Nov. 13, 2026 (minutes approvals omitted). On Aug. 14, 2026 the Task Force asked staff for a motions tracker; none is posted (GR-N21), so this table is compiled from the minutes on the County's Task Force page. It reports what the minutes record and does not speak for the Task Force.",
+  "motions_status_as_of": "Dec. 10, 2026",
+  "motions_status_note": "Letters to the BCC and any responses are the subject of a pending public records request (GR-N20).",
+  "motions_status_key": [
+   [
+    "Sent",
+    "A transmittal to the BCC is in the public record. The Delivered column cites it."
+   ],
+   [
+    "Awaiting letter",
+    "Listed in the minutes for the Chair's recommendation letter to the BCC; the letter is not yet in the public record."
+   ],
+   [
+    "No transmittal on record",
+    "The motion was adopted and addressed to the BCC, and no transmittal has been located in the public record as of the status date. This does not establish that nothing was sent (see GR-N20)."
+   ],
+   [
+    "Internal",
+    "Task Force governance or a request to staff; no delivery to the BCC called for."
+   ],
+   [
+    "Not adopted",
+    "The motion failed or was withdrawn; nothing to deliver."
+   ]
+  ],
   "gap_intro": "Open questions the public record does not yet answer, grouped by owning department. Each names the record that would answer it, phrased for a public records request under Chapter 119, F.S."
  },
  "contact": "rickmunroePRR@gmail.com",
@@ -68,7 +92,7 @@
    "Under way now: the Siesta Drive (SR 758) North Bridge rehabilitation and the FDOT bridge-control upgrades, the first Siesta Beach trolley shelter, the BREEZE trolley route pilot, and Midnight Pass monitoring.",
    "Approved and coming next: the Midnight Pass Road pedestrian bridge replacement (construction planned May-Dec. 2027), the island drainage feasibility study, two sewer projects added to the CIP on Nov. 4, Village paver repairs and custodial services, and the Nora Patterson boardwalk repair.",
    "Planned or proposed: the Siesta Key Community Master Plan (draft Kimley-Horn agreement, up to $459,000), South Siesta beach nourishment (no date), and Task Force recommendations on trolley pullouts, Old Stickney Point Road streetlights and a privately funded Village pilot.",
-   "Decisions to watch: the BCC's Dec. 11 policy retreat, the Dec. 15 review of unstarted capital projects, the Dec. 16 decision on how to fund the master plan consultant, HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
+   "Decisions to watch: the BCC's Dec. 11 policy retreat, the Dec. 15 review of unstarted capital projects and Siesta Key Village custodial contract (Item 28), the Dec. 16 decision on how to fund the master plan consultant (Item 6), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
    "Not yet answered: 47 open questions, 27 of them covered by pending public records requests. Records released Dec. 4 and Dec. 7 answered the pedestrian bridge award question and partly answered four others, including the master plan contract. On Dec. 8 the County reported that no scope or cost exists yet for Midnight Pass permitting."
   ],
   "sections": [
@@ -208,7 +232,7 @@
      [
       "R25",
       "Siesta Key Community Master Plan. A draft Kimley-Horn agreement sets the scope, a fee of up to $459,000 and a schedule of about 10 months; it is not yet approved, and staff report no funding source identified.",
-      "BCC discussion of the funding source Dec. 16, 2026",
+      "BCC discussion of the funding source Dec. 16, 2026 (Item 6)",
       "$459,000 not to exceed (draft)"
      ],
      [
@@ -992,9 +1016,9 @@
     },
     {
      "label": "Staff cover memo for the Dec. 16, 2026 BCC discussion item: Siesta Key Community Master Plan (Planning and Development Services)",
-     "url": null,
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFile/Cover%20Memo%20-%20PLANNING%20AND%20DEVELOPMENT%20SERVICES%20-%20Siesta%20Key%20Community%20Master.pdf?documentType=1&meetingId=1990&itemId=35137&publishId=125318&isSection=False&isAttachment=True",
      "date": "2026-12-16",
-     "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
+     "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026); also posted in the Dec. 16 agenda packet"
     },
     {
      "label": "Notice of Recommended Award packet, RFP 262865CG (proposal tabulation, shortlist and final ranking), Aug. 12, 2026",
@@ -1009,7 +1033,7 @@
      "type": "Public record: Task Force meeting packet attachment"
     },
     {
-     "label": "Dec. 16, 2026 BCC agenda, item 4: policy direction on the funding source for the Siesta Key Community Master Plan consultant (Longboat Key News agenda listing)",
+     "label": "Dec. 16, 2026 BCC agenda, Item 6 (amended agenda; first listed as Item 4): policy direction on the funding source for the Siesta Key Community Master Plan consultant (Longboat Key News agenda listing)",
      "url": "https://lbknews.com/culture-key/event/sarasota-county-commission-regular-meeting-5/",
      "date": "2026-12-03",
      "type": "Agenda listing (secondary)"
@@ -3052,6 +3076,24 @@
  ],
  "changes": [
   {
+   "id": "CL-025",
+   "date": "2026-12-10",
+   "change": "Released v1.7. Updated the release labels; project records, evidence grades, motion statuses and tracker outcomes are unchanged from the working draft.",
+   "rows": "Cover; Dashboard; Change Log"
+  },
+  {
+   "id": "CL-024",
+   "date": "2026-12-10",
+   "change": "Task Force Motions: added a Status with the BCC column (Sent, Awaiting letter, No transmittal on record, Internal, Not adopted). Renamed Sent to the BCC to Delivered to the BCC (how and when), and County response on record to BCC outcome / County response on record. M-04 and M-06 now cite the staff liaison's Aug. 26, 2026 email transmitting the Chair's Status Report No. 1 to the BCC (County records release PRR-2026-10883). M-06 now notes the BCC's Aug. 25, 2026 approval of the WSP study (N-02). Status definitions added to the Legend.",
+   "rows": "M-01 to M-17; GR-N20, GR-N21"
+  },
+  {
+   "id": "CL-023",
+   "date": "2026-12-09",
+   "change": "Corrected the agenda item number to Item 6 (amended agenda). Linked the County's posted cover memo. Noted the Dec. 15 consent item awarding the Siesta Key Village custodial term contract to TFR Cleaning Services (Jan-Pro of Manasota) through May 31, 2028.",
+   "rows": "R25; GR-N01; N-25, GR-N23; N-12, N-14; S-026, S-029, S-079"
+  },
+  {
    "id": "CL-022",
    "date": "2026-12-09",
    "change": "FEMA project reports released by the County (PRR-2026-10879, Dec. 8, 2026): R33 confirmed at $38,181,120 (projects 761062 and 761067) and raised to Good-Verified; Siesta Key-specific FEMA projects added to R31 and R32. GR-31, GR-32 and GR-33 answered; GR-N15 partly answered with a noted conflict. GR-22 partly answered (beginning fund balance referred to the Clerk and Comptroller).",
@@ -3193,6 +3235,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "\u2014",
+   "bcc_status": "Internal",
+   "sent": "Not applicable: internal Task Force action.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": "https://www.scgov.net/home/showpublisheddocument/76780/639231602669670000"
   },
@@ -3204,6 +3249,9 @@
    "vote": "5-2",
    "outcome": "Adopted",
    "rows": "\u2014",
+   "bcc_status": "Internal",
+   "sent": "Not applicable: internal Task Force action.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": "https://www.scgov.net/home/showpublisheddocument/76780/639231602669670000"
   },
@@ -3215,6 +3263,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "\u2014",
+   "bcc_status": "Internal",
+   "sent": "Not applicable: internal Task Force action.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": "https://www.scgov.net/home/showpublisheddocument/76780/639231602669670000"
   },
@@ -3226,6 +3277,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "R26, N-01",
+   "bcc_status": "Sent",
+   "sent": "Chair's Status Report No. 1 (dated 8/25/2026), item SK2026-001. Emailed to the BCC by the staff liaison on 8/26/2026 (County records release PRR-2026-10883).",
+   "response": "Master Plan scope lists the Atwell study only as background item 1.A(f) (R25). No BCC action on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3237,6 +3291,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "\u2014",
+   "bcc_status": "Internal",
+   "sent": "Not applicable: internal Task Force action.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": "https://www.scgov.net/home/showpublisheddocument/76780/639231602669670000"
   },
@@ -3248,6 +3305,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "R34, N-03, N-04",
+   "bcc_status": "Sent",
+   "sent": "Chair's Status Report No. 1 (dated 8/25/2026), items SK2026-002 and SK2026-003. Emailed to the BCC by the staff liaison on 8/26/2026 (County records release PRR-2026-10883).",
+   "response": "BCC approved the WSP study (WA 250577) on 8/25/2026, the day before the letter was emailed (N-02). BCC redirected the $16.7M residuals to River Road on 8/26/2026 (N-04). On 11/18/2026 it created direct-select authority and steered the $7.49M Ian balance to stormwater land (R34). No Siesta award.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3259,6 +3319,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "R08, R13",
+   "bcc_status": "Internal",
+   "sent": "Not applicable: request to staff.",
+   "response": "Fulfilled: Quartermaine presented on 8/14/2026.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3270,6 +3333,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "R13, N-08",
+   "bcc_status": "No transmittal on record",
+   "sent": "Minutes call for a letter through the staff liaison (8/14/2026). Status Report No. 1 lists street sweeping only as a briefing topic. Trash pick-up re-listed 11/13/2026 for the Chair's recommendation letter. No transmittal in the public record as of 12/10/2026.",
+   "response": "Discussed again 10/16/2026. Additional street sweeping reported as a response (Siesta Sand, 11/1/2026). No BCC action on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3281,6 +3347,9 @@
    "vote": "Failed (minutes: \"failed, 6-1\")",
    "outcome": "Failed",
    "rows": "R22, R24",
+   "bcc_status": "Not adopted",
+   "sent": "Not applicable: motion failed.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3292,6 +3361,9 @@
    "vote": "5-2",
    "outcome": "Adopted",
    "rows": "R09, R26",
+   "bcc_status": "No transmittal on record",
+   "sent": "No transmittal in the public record as of 12/10/2026.",
+   "response": "Staff liaison stated the Task Force does not direct staff; the liaison assigns subject-matter experts as topics require (8/14 minutes). No BCC action on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3303,6 +3375,9 @@
    "vote": "\u2014",
    "outcome": "Withdrawn",
    "rows": "R25",
+   "bcc_status": "Not adopted",
+   "sent": "Not applicable: motion withdrawn.",
+   "response": "\u2014",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3314,6 +3389,9 @@
    "vote": "6-1",
    "outcome": "Adopted",
    "rows": "R17, R43",
+   "bcc_status": "No transmittal on record",
+   "sent": "Motion calls for a letter to the TDC and the BCC. No transmittal in the public record as of 12/10/2026.",
+   "response": "No response on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3325,6 +3403,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "N-16, N-24",
+   "bcc_status": "No transmittal on record",
+   "sent": "Motion calls for a letter of support. No transmittal in the public record as of 12/10/2026.",
+   "response": "Both adopted by the BCC on 11/4/2026: CIP #88132 Sandy Nook ($1,409,069) and CIP #88133 Baywood II ($1,270,569).",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3336,6 +3417,9 @@
    "vote": "6-0 (one member had left)",
    "outcome": "Adopted",
    "rows": "R04, N-11, N-19",
+   "bcc_status": "Awaiting letter",
+   "sent": "Listed 11/13/2026 for the Chair's recommendation letter to the BCC. Letter not in the public record as of 12/10/2026.",
+   "response": "Sites not selected; County officials said pullouts need engineering evaluation (Siesta Sand, 11/1/2026). No BCC action on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3347,6 +3431,9 @@
    "vote": "Unanimous (both votes)",
    "outcome": "Adopted",
    "rows": "N-28",
+   "bcc_status": "Awaiting letter",
+   "sent": "Listed 11/13/2026 for the Chair's recommendation letter to the BCC. Letter not in the public record as of 12/10/2026.",
+   "response": "No response on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3358,6 +3445,9 @@
    "vote": "Unanimous",
    "outcome": "Adopted",
    "rows": "R46, N-27",
+   "bcc_status": "Awaiting letter",
+   "sent": "Listed 11/13/2026 for the Chair's recommendation letter to the BCC. Letter not in the public record as of 12/10/2026.",
+   "response": "No response on record.",
    "minutes": "Approved minutes",
    "url": null
   },
@@ -3369,6 +3459,9 @@
    "vote": "\u2014",
    "outcome": "Withdrawn",
    "rows": "R22, R24",
+   "bcc_status": "Not adopted",
+   "sent": "Not applicable: motion withdrawn.",
+   "response": "Withdrawn after discussion on Nov. 13, 2026 with no further action (draft minutes).",
    "minutes": "Draft minutes (on 12/4/2026 agenda for approval)",
    "url": null
   }
