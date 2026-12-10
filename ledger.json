@@ -1,16 +1,20 @@
 {
+ "question_counts": {
+  "unresolved": 44,
+  "pending_coverage": 23
+ },
  "meta": {
-  "version": "v1.7",
+  "version": "v1.7.1",
   "as_of_long": "December 10, 2026",
-  "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Every row cites the public record behind its claim and carries an evidence grade. Start with the What's Happening tab.",
-  "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger draws only on public records.",
-  "cover_principle": "Record what the public record shows, grade it, and name the record that would close each open question. Open questions are pursued as public records requests under Chapter 119, Florida Statutes.",
+  "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Each row carries an evidence grade. Read its citations where available; a row without a citation is not evidence that a claim has been verified. Start with the What's Happening tab.",
+  "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger distinguishes documented claims from proposals and claims awaiting support.",
+  "cover_principle": "Record what the public record shows, grade it and identify what would answer each open question. Requests for existing County records use Chapter 119, Florida Statutes; not every question has a pending request.",
   "cover_license": "Released under the Creative Commons Attribution 4.0 International license (CC BY 4.0): anyone may copy, share and adapt it with credit to \"Siesta Key Project Ledger, maintained by Rick Munroe.\" The license is irrevocable for copies already released. Linked third-party documents are not covered by this license. Provided as is, without warranty; not legal, financial or engineering advice. https://creativecommons.org/licenses/by/4.0/",
   "cover_use": "The maintainer is a member of the Siesta Key Beautification Task Force. This ledger is a one-way public reference compiled from public records; it is not a Task Force work product and is not offered for Task Force action. Members of the public may send corrections with a source. Task Force members should raise corrections or comments at a noticed Task Force meeting rather than by writing to the maintainer or to other members (s. 286.011, F.S.). The ledger and its Change Log are kept as public records.",
   "disclaimer": "Not a Sarasota County or Task Force document. Compiled from public sources and not certified by County staff. Members of the public may send corrections, with a source, to rickmunroePRR@gmail.com.",
   "top_story": {
-   "date": "Dec. 7, 2026",
-   "text": "Amendment 3 passed Nov. 3 (62.6% in Sarasota County). The County projects a $46.85M FY28 revenue loss and will review unstarted capital projects Dec. 15. County staff have declined to work on this ledger, so it continues as an independent public record. On Dec. 16 the BCC will discuss how to pay for the Kimley-Horn master plan consultant (up to $459,000). Records released Dec. 7 show staff have identified no funding source and, after County Attorney review, found the consulting work does not appear eligible for Tourist Development Tax funds. Kimley-Horn ranked first with all five evaluators; its $459,000 proposal was the highest of five priced proposals ($144,000 to $459,000). Earlier records (Dec. 4) gave the pedestrian bridge low bid ($1,010,392, Gosalia Concrete)."
+   "date": "Dec. 10, 2026",
+   "text": "The Dec. 16 Board agenda asks for direction on a funding source for the proposed Siesta Key Community Master Plan consultant (Item 6). The unsigned Kimley-Horn agreement is capped at $459,000. Staff report no identified funding source and say the consulting work does not appear eligible for Tourist Development Tax funds. Separately, the Dec. 15 consent agenda lists a proposed successor contract for Siesta Key Village custodial services (Item 28). Neither outcome is recorded."
   },
   "grades": [
    [
@@ -83,7 +87,7 @@
     "The motion failed or was withdrawn; nothing to deliver."
    ]
   ],
-  "gap_intro": "Open questions the public record does not yet answer, grouped by owning department. Each names the record that would answer it, phrased for a public records request under Chapter 119, F.S."
+  "gap_intro": "All Gap Register entries are retained, including resolved ones. Open, requested and partial entries count as unresolved. A request can end without resolving the question; the Records Requests sheet reports request outcomes separately."
  },
  "contact": "rickmunroePRR@gmail.com",
  "happening": {
@@ -92,8 +96,8 @@
    "Under way now: the Siesta Drive (SR 758) North Bridge rehabilitation and the FDOT bridge-control upgrades, the first Siesta Beach trolley shelter, the BREEZE trolley route pilot, and Midnight Pass monitoring.",
    "Approved and coming next: the Midnight Pass Road pedestrian bridge replacement (construction planned May-Dec. 2027), the island drainage feasibility study, two sewer projects added to the CIP on Nov. 4, Village paver repairs and custodial services, and the Nora Patterson boardwalk repair.",
    "Planned or proposed: the Siesta Key Community Master Plan (draft Kimley-Horn agreement, up to $459,000), South Siesta beach nourishment (no date), and Task Force recommendations on trolley pullouts, Old Stickney Point Road streetlights and a privately funded Village pilot.",
-   "Decisions to watch: the BCC's Dec. 11 policy retreat, the Dec. 15 review of unstarted capital projects and Siesta Key Village custodial contract (Item 28), the Dec. 16 decision on how to fund the master plan consultant (Item 6), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
-   "Not yet answered: 47 open questions, 27 of them covered by pending public records requests. Records released Dec. 4 and Dec. 7 answered the pedestrian bridge award question and partly answered four others, including the master plan contract. On Dec. 8 the County reported that no scope or cost exists yet for Midnight Pass permitting."
+   "Decisions to watch: the BCC's Dec. 11 policy retreat, the reported Dec. 15 capital review and proposed Village custodial contract (Item 28), the Dec. 16 discussion on how to fund the master plan consultant (Item 6), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
+   "Not yet answered: 44 of 50 questions remain unresolved. Of these, 23 have an item still pending in a filed records request. Counts reflect responses reviewed through Dec. 8; the County\u2019s two Dec. 10 afternoon releases are not included. The County reported no scope or cost yet for Midnight Pass permitting; FEMA records confirmed debris costs but left an obligation-date discrepancy."
   ],
   "sections": [
    {
@@ -184,8 +188,8 @@
      ],
      [
       "N-25",
-      "General custodial services for Siesta Key Village (High Sources Inc.); the current contract expires Jan. 4, 2027 and a successor is out to bid.",
-      "Current contract ends Jan. 4, 2027; successor award not yet in the record",
+      "High Sources Inc. provides Village custodial services. The successor solicitation closed Oct. 22; the Dec. 15 consent agenda lists a proposed term contract with TFR Cleaning Services, Inc., dba Jan-Pro of Manasota.",
+      "Dec. 15, 2026, Item 28; no Board outcome on record. Current contract ends Jan. 4, 2027.",
       "$9,700/month"
      ],
      [
@@ -398,6 +402,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-001",
      "label": "Sarasota County \u2014 Resurfacing Siesta Key project page",
      "url": "https://www.scgov.net/government/capital-projects/selected-county-projects/resurfacing-siesta-key",
      "date": "2026-08-24",
@@ -421,24 +426,28 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-002",
      "label": "Notice of Recommended Award and bid tabulation, IFB 262861MN (Midnight Pass Road Pedestrian Bridge)",
      "url": null,
      "date": "2026-08-26",
      "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 4, 2026)"
     },
     {
+     "sid": "S-003",
      "label": "County fact sheet: Midnight Pass Pedestrian Bridge, CIP 95704",
      "url": "https://www.scgov.net/home/showpublisheddocument/78418/639317215500430000",
      "date": "2026-12-01",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-004",
      "label": "Sarasota News Leader \u2014 Pedestrian bridge / Grand Canal",
      "url": "https://sarasotanewsleader.com/county-soliciting-bids-for-new-pedestrian-bridge-to-replace-wooden-structure-over-grand-canal-on-siestas-midnight-pass-road/",
      "date": "2026-08-24",
      "type": "Sarasota News Leader"
     },
     {
+     "sid": "S-005",
      "label": "Ordinance 2025-023 (FY2026-FY2030 CIP; Table 14-2)",
      "url": null,
      "date": "2025",
@@ -462,6 +471,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-006",
      "label": "County fact sheet: Siesta Beach Transit Amenities, CIP 74502-9",
      "url": "https://www.scgov.net/home/showpublisheddocument/78444/639317216161100000",
      "date": "2026-12-01",
@@ -485,6 +495,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -572,12 +583,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-008",
      "label": "BCC action agenda, Aug. 25, 2026, Item 40 (WA 250577, WSP)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=6960",
      "date": "2026-08-25",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-009",
      "label": "Sarasota News Leader: Siesta Key drainage study plans win approval",
      "url": "https://sarasotanewsleader.com/siesta-key-drainage-study-plans-win-approval-of-sarasota-county-commission/",
      "date": "2026-08-28",
@@ -601,6 +614,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-010",
      "label": "Siesta Sand: Task force turns focus to infrastructure, flooding and funding",
      "url": "https://siestasand.us/siesta-key-task-force-turns-focus-to-infrastructure-flooding-and-funding/",
      "date": "2026-09-01",
@@ -656,6 +670,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -679,24 +694,28 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-011",
      "label": "Surtax 4 Project Review & Transportation Plan Memo (Lewis to BOCC)",
      "url": null,
      "date": "2026-07-30",
      "type": "County administrative memo"
     },
     {
+     "sid": "S-012",
      "label": "Resolution R2026-136 (Surtax 4 Fifth Revised Exhibit A)",
      "url": null,
      "date": "2026-06-17",
      "type": "County resolution"
     },
     {
+     "sid": "S-013",
      "label": "Ordinance O2022-001 (Surtax 4 enabling authority; referendum 11/8/2022)",
      "url": null,
      "date": "2022-11-08",
      "type": "County ordinance / referendum"
     },
     {
+     "sid": "S-014",
      "label": "Sarasota County CIP Prioritization Listing FY27-FY31",
      "url": null,
      "date": "2026-04-29",
@@ -720,24 +739,28 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-015",
      "label": "Public Utilities: Consent Order page and spill log",
      "url": "https://www.scgov.net/government/public-utilities-water/consent-order",
      "date": "2026-12-01",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-016",
      "label": "Siesta Sand \u2014 SK lift station operational, tanks to be decommissioned",
      "url": "https://siestasand.us/new-siesta-key-lift-station-is-operational-old-wastewater-treatment-tanks-to-be-decommissioned-beginning-in-may/",
      "date": "2026-08-24",
      "type": "Siesta Sand"
     },
     {
+     "sid": "S-011",
      "label": "Surtax 4 Project Review & Transportation Plan Memo (Lewis to BOCC)",
      "url": null,
      "date": "2026-07-30",
      "type": "County administrative memo"
     },
     {
+     "sid": "S-014",
      "label": "Sarasota County CIP Prioritization Listing FY27-FY31",
      "url": null,
      "date": "2026-04-29",
@@ -761,6 +784,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -784,12 +808,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-011",
      "label": "Surtax 4 Project Review & Transportation Plan Memo (Lewis to BOCC)",
      "url": null,
      "date": "2026-07-30",
      "type": "County administrative memo"
     },
     {
+     "sid": "S-014",
      "label": "Sarasota County CIP Prioritization Listing FY27-FY31",
      "url": null,
      "date": "2026-04-29",
@@ -813,12 +839,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-011",
      "label": "Surtax 4 Project Review & Transportation Plan Memo (Lewis to BOCC)",
      "url": null,
      "date": "2026-07-30",
      "type": "County administrative memo"
     },
     {
+     "sid": "S-012",
      "label": "Resolution R2026-136 (Surtax 4 Fifth Revised Exhibit A)",
      "url": null,
      "date": "2026-06-17",
@@ -842,12 +870,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-017",
      "label": "FDEP Strategic Beach Management Plan, Southwest Gulf Coast (Aug. 2026)",
      "url": "https://floridadep.gov/sites/default/files/SBMP-SouthwestGulfCoastRegion_2026.pdf",
      "date": "2026-08-01",
      "type": "State / federal agency"
     },
     {
+     "sid": "S-018",
      "label": "FDEP 2024 Hurricanes Recovery Plan (Debby / Helene / Milton)",
      "url": "https://floridadep.gov/sites/default/files/2024%20Hurricanes%20Debby_Helene_Milton_Recovery%20Plan_Final_0_0.pdf",
      "date": "2024",
@@ -871,18 +901,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-019",
      "label": "BCC minutes, Sept. 22, 2026 (Items 21 and 34)",
      "url": "https://sarasotacounty.granicus.com/MinutesViewer.php?view_id=52&clip_id=6998",
      "date": "2026-09-22",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-020",
      "label": "Your Observer: Midnight Pass stable enough to make plans",
      "url": "https://www.yourobserver.com/news/2026/sep/28/midnight-pass-stable-make-plans/",
      "date": "2026-09-28",
      "type": "News coverage"
     },
     {
+     "sid": "S-021",
      "label": "Siesta Sand \u2014 Sarasota County approves annual funding for Midnight Pass surveys",
      "url": "https://siestasand.us/sarasota-county-approves-annual-funding-for-midnight-pass-surveys/",
      "date": "2026-08-24",
@@ -906,18 +939,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-019",
      "label": "BCC minutes, Sept. 22, 2026 (Items 21 and 34)",
      "url": "https://sarasotacounty.granicus.com/MinutesViewer.php?view_id=52&clip_id=6998",
      "date": "2026-09-22",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-020",
      "label": "Your Observer: Midnight Pass stable enough to make plans",
      "url": "https://www.yourobserver.com/news/2026/sep/28/midnight-pass-stable-make-plans/",
      "date": "2026-09-28",
      "type": "News coverage"
     },
     {
+     "sid": "S-022",
      "label": "County response to a public records request, Item 2: no scope of work, cost estimate, task order or purchase order yet; funding expected from WCIND Grant S-519C",
      "url": null,
      "date": "2026-12-08",
@@ -941,6 +977,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-023",
      "label": "Sarasota County FY2027 tentative budget and millage hearing packet",
      "url": "https://www.scgov.net/home/showpublisheddocument/76831/639234481086170000",
      "date": "2026-09-09",
@@ -980,12 +1017,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-024",
      "label": "Solicitation 2026-QQ-872: Brick paver restoration, Siesta Key Village PID (GovTribe)",
      "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/brick-paver-restoration-in-the-siesta-key-village-public-improvement-district-2026qq872",
      "date": "2026-10-30",
      "type": "Procurement listing"
     },
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -1009,42 +1048,49 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-025",
      "label": "Draft Agreement SR 2865, Siesta Key Community Master Plan (Kimley-Horn and Associates), file dated Oct. 22, 2026 (Attachment 1 to the Dec. 16, 2026 BCC item)",
      "url": null,
      "date": "2026-10-22",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
     },
     {
+     "sid": "S-026",
      "label": "Staff cover memo for the Dec. 16, 2026 BCC discussion item: Siesta Key Community Master Plan (Planning and Development Services)",
      "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFile/Cover%20Memo%20-%20PLANNING%20AND%20DEVELOPMENT%20SERVICES%20-%20Siesta%20Key%20Community%20Master.pdf?documentType=1&meetingId=1990&itemId=35137&publishId=125318&isSection=False&isAttachment=True",
      "date": "2026-12-16",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026); also posted in the Dec. 16 agenda packet"
     },
     {
+     "sid": "S-027",
      "label": "Notice of Recommended Award packet, RFP 262865CG (proposal tabulation, shortlist and final ranking), Aug. 12, 2026",
      "url": null,
      "date": "2026-08-12",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
     },
     {
+     "sid": "S-028",
      "label": "Draft Agreement SR 2865 (same text), a separate download file in a Siesta Key Beautification Task Force meeting packet",
      "url": null,
      "date": "2026-10-15",
      "type": "Public record: Task Force meeting packet attachment"
     },
     {
+     "sid": "S-029",
      "label": "Dec. 16, 2026 BCC agenda, Item 6 (amended agenda; first listed as Item 4): policy direction on the funding source for the Siesta Key Community Master Plan consultant (Longboat Key News agenda listing)",
      "url": "https://lbknews.com/culture-key/event/sarasota-county-commission-regular-meeting-5/",
      "date": "2026-12-03",
      "type": "Agenda listing (secondary)"
     },
     {
+     "sid": "S-030",
      "label": "Sarasota News Leader: Kimley-Horn recommended to lead Siesta Key Community Master Plan",
      "url": "https://sarasotanewsleader.com/kimley-horn-recommended-as-consulting-firm-to-lead-process-of-creating-new-siesta-key-community-master-plan",
      "date": "2026-08-14",
      "type": "News coverage"
     },
     {
+     "sid": "S-031",
      "label": "Sarasota News Leader \u2014 Master Plan RFP evaluation set for June 30",
      "url": "https://sarasotanewsleader.com/evaluation-of-bids-for-consulting-on-creation-of-new-siesta-key-community-master-plan-set-for-june-30/",
      "date": "2026-08-24",
@@ -1068,6 +1114,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-032",
      "label": "Sarasota County \u2014 Siesta Key Beautification Task Force page",
      "url": "https://www.scgov.net/government/advisory-councils/siesta-key-beautification-task-force",
      "date": "2026-08-24",
@@ -1091,12 +1138,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-033",
      "label": "Herald-Tribune: Sarasota homeowners could get Amendment 3 tax break. But at what cost?",
      "url": "https://www.heraldtribune.com/story/news/local/sarasota/2026/11/23/sarasota-homeowners-could-get-amendment-3-tax-break-but-at-what-cost/92709444007/",
      "date": "2026-11-23",
      "type": "News coverage"
     },
     {
+     "sid": "S-034",
      "label": "Sarasota News Leader \u2014 Steube expresses support for $30M SK request",
      "url": "https://sarasotanewsleader.com/congressman-steube-expresses-support-for-siesta-organizations-request-that-county-spend-30-million-to-revive-key-in-aftermath-of-2024-storms/",
      "date": "2026-08-24",
@@ -1120,6 +1169,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-035",
      "label": "County public notice: HMGP-4673-0169-R lift stations",
      "url": "https://www.scgov.net/Home/Components/News/News/8175/",
      "date": "2026-10-01",
@@ -1175,12 +1225,14 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-036",
      "label": "FEMA project reports, DR-4828 (Helene): 811638 South Siesta Key Beach renourishment; 810987 and 810988 countywide debris",
      "url": null,
      "date": "2026-12-08",
      "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
     },
     {
+     "sid": "S-037",
      "label": "Your Observer \u2014 Sarasota County awaits FEMA funds",
      "url": "https://www.yourobserver.com/news/2026/jul/09/sarasota-county-awaits-fema-funds/",
      "date": "2026-07-09",
@@ -1204,12 +1256,14 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-038",
      "label": "FEMA project reports, DR-4834 (Milton): 950805, 950849, 950851, 950848, 957797, 1065249, 957895 (Siesta Key sites) and countywide debris projects",
      "url": null,
      "date": "2026-12-08",
      "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
     },
     {
+     "sid": "S-037",
      "label": "Your Observer \u2014 Sarasota County awaits FEMA funds",
      "url": "https://www.yourobserver.com/news/2026/jul/09/sarasota-county-awaits-fema-funds/",
      "date": "2026-07-09",
@@ -1233,12 +1287,14 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-039",
      "label": "FEMA project reports 761062 ($35,819,200) and 761067 ($2,361,920), DR-4834 expedited debris removal, both obligated Oct. 31, 2024 at 100% federal share, with County debris cost spreadsheets",
      "url": null,
      "date": "2026-12-08",
      "type": "Public record: County records request response, PRR-2026-10879 (released Dec. 8, 2026)"
     },
     {
+     "sid": "S-040",
      "label": "FEMA.gov \u2014 Additional $114M debris-removal obligation for Florida",
      "url": "https://www.fema.gov/press-release/20241203/fema-approves-additional-114-million-debris-removal-following-floridas",
      "date": "2024-12-03",
@@ -1262,18 +1318,21 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-041",
      "label": "Sarasota News Leader: Nearly $7.5M left in Ian recovery grant to go to stormwater land",
      "url": "https://sarasotanewsleader.com/nearly-7-5-million-left-out-of-federal-grant-for-hurricane-ian-recovery-to-be-dedicated-to-potential-purchases-of-land-suitable-for-stormwater-initiatives-county-commission-decides/",
      "date": "2026-11-19",
      "type": "News coverage"
     },
     {
+     "sid": "S-042",
      "label": "WWSB: Sarasota County seeks more flexibility to award storm recovery funds",
      "url": "https://www.mysuncoast.com/2026/11/18/sarasota-county-seeks-more-flexibility-award-storm-recovery-funds/",
      "date": "2026-11-18",
      "type": "News coverage"
     },
     {
+     "sid": "S-043",
      "label": "Resilient SRQ 2024 Storms \u2014 Board activity",
      "url": "https://2024storms.resilientsrq.net/board-activity",
      "date": "2026-08-24",
@@ -1297,6 +1356,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-017",
      "label": "FDEP Strategic Beach Management Plan, Southwest Gulf Coast (Aug. 2026)",
      "url": "https://floridadep.gov/sites/default/files/SBMP-SouthwestGulfCoastRegion_2026.pdf",
      "date": "2026-08-01",
@@ -1448,12 +1508,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-044",
      "label": "FDOT fact sheet 451280-1: SR 758 Sarasota Bay Bridge",
      "url": "https://www.swflroads.com/factsheet/412",
      "date": "2026-11-30",
      "type": "State / federal agency"
     },
     {
+     "sid": "S-045",
      "label": "FDOT District 1 Roadwatch",
      "url": "https://www.swflroads.com/roadwatch/fdot-district-one-roadwatch.pdf",
      "date": "2026-08-24",
@@ -1477,18 +1539,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-019",
      "label": "BCC minutes, Sept. 22, 2026 (Items 21 and 34)",
      "url": "https://sarasotacounty.granicus.com/MinutesViewer.php?view_id=52&clip_id=6998",
      "date": "2026-09-22",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-046",
      "label": "Your Observer: Beach settlement faces legal hurdles",
      "url": "https://www.yourobserver.com/news/2026/oct/07/sarasota-county-beach-settlement-legal-hurdles/",
      "date": "2026-10-07",
      "type": "News coverage"
     },
     {
+     "sid": "S-047",
      "label": "Herald-Tribune \u2014 Sarasota County wins three beach lots (SK settlement)",
      "url": "https://www.heraldtribune.com/picture-gallery/news/local/sarasota/2026/07/08/sarasota-county-wins-three-beach-lots-in-siesta-key-settlement/90836216007/",
      "date": "2026-07-08",
@@ -1512,12 +1577,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-023",
      "label": "Sarasota County FY2027 tentative budget and millage hearing packet",
      "url": "https://www.scgov.net/home/showpublisheddocument/76831/639234481086170000",
      "date": "2026-09-09",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-048",
      "label": "Sarasota County Tax Collector \u2014 2025 Millage Rates (Lighting-Siesta Key L018)",
      "url": "https://www.sarasotataxcollector.gov/docs/2025Millage",
      "date": "2025",
@@ -1541,24 +1608,28 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-023",
      "label": "Sarasota County FY2027 tentative budget and millage hearing packet",
      "url": "https://www.scgov.net/home/showpublisheddocument/76831/639234481086170000",
      "date": "2026-09-09",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-049",
      "label": "BCC action agenda, Nov. 4, 2026 (Items 39 and 55)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7038",
      "date": "2026-11-04",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-050",
      "label": "Sarasota County \u2014 Capital Programming ($623.3M CIP / FY26-30)",
      "url": "https://www.scgov.net/government/transportation/planning-engineering-and-regulation/capital-programming",
      "date": "2026-08-24",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-005",
      "label": "Ordinance 2025-023 (FY2026-FY2030 CIP; Table 14-2)",
      "url": null,
      "date": "2025",
@@ -1582,24 +1653,28 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-051",
      "label": "Suncoast Searchlight: County kills $18.1M Boatyard deal over title dispute",
      "url": "https://suncoastsearchlight.org/sarasota-county-boatyard-purchase-terminated-siesta/",
      "date": "2026-11-05",
      "type": "News coverage"
     },
     {
+     "sid": "S-049",
      "label": "BCC action agenda, Nov. 4, 2026 (Items 39 and 55)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7038",
      "date": "2026-11-04",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-052",
      "label": "Sarasota News Leader: Commission tells staff to terminate Boatyard purchase",
      "url": "https://sarasotanewsleader.com/on-split-vote-county-commission-tells-staff-to-terminate-contract-to-purchase-boatyard-property-on-stickney-point-road/",
      "date": "2026-11-06",
      "type": "News coverage"
     },
     {
+     "sid": "S-053",
      "label": "Business Observer \u2014 Sarasota County Stickney Point acquisition",
      "url": "https://www.businessobserverfl.com/news/2026/feb/11/sarasota-county-stickney-point-acquisition/",
      "date": "2026-02-11",
@@ -1623,6 +1698,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-054",
      "label": "Sarasota News Leader \u2014 New seawall approved at Point of Rocks",
      "url": "https://sarasotanewsleader.com/new-seawall-approved-at-iconic-property-located-at-point-of-rocks-on-siesta-key/",
      "date": "2026-06-02",
@@ -1646,12 +1722,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-055",
      "label": "SKBTF approved minutes, July 17, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/76780/639231602669670000",
      "date": "2026-07-17",
      "type": "Sarasota County (Task Force minutes)"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1675,18 +1753,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-008",
      "label": "BCC action agenda, Aug. 25, 2026, Item 40 (WA 250577, WSP)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=6960",
      "date": "2026-08-25",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-009",
      "label": "Sarasota News Leader: Siesta Key drainage study plans win approval",
      "url": "https://sarasotanewsleader.com/siesta-key-drainage-study-plans-win-approval-of-sarasota-county-commission/",
      "date": "2026-08-28",
      "type": "News coverage"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1710,18 +1791,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-042",
      "label": "WWSB: Sarasota County seeks more flexibility to award storm recovery funds",
      "url": "https://www.mysuncoast.com/2026/11/18/sarasota-county-seeks-more-flexibility-award-storm-recovery-funds/",
      "date": "2026-11-18",
      "type": "News coverage"
     },
     {
+     "sid": "S-041",
      "label": "Sarasota News Leader: Nearly $7.5M left in Ian recovery grant to go to stormwater land",
      "url": "https://sarasotanewsleader.com/nearly-7-5-million-left-out-of-federal-grant-for-hurricane-ian-recovery-to-be-dedicated-to-potential-purchases-of-land-suitable-for-stormwater-initiatives-county-commission-decides/",
      "date": "2026-11-19",
      "type": "News coverage"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1745,12 +1829,14 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-057",
      "label": "Sarasota News Leader: With $15.6M boost, South River Road improvements might be completed",
      "url": "https://sarasotanewsleader.com/with-15-6-million-boost-county-commissioners-believe-south-river-road-improvements-finally-might-be-completed/",
      "date": "2026-09-07",
      "type": "News coverage"
     },
     {
+     "sid": "S-058",
      "label": "BOCC Agenda \u2014 August 26, 2026",
      "url": null,
      "date": "2026-08-26",
@@ -1774,12 +1860,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-059",
      "label": "SKBTF approved minutes, Aug. 14, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/77257/639261921866100000",
      "date": "2026-08-14",
      "type": "Sarasota County (Task Force minutes)"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1803,18 +1891,21 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-059",
      "label": "SKBTF approved minutes, Aug. 14, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/77257/639261921866100000",
      "date": "2026-08-14",
      "type": "Sarasota County (Task Force minutes)"
     },
     {
+     "sid": "S-009",
      "label": "Sarasota News Leader: Siesta Key drainage study plans win approval",
      "url": "https://sarasotanewsleader.com/siesta-key-drainage-study-plans-win-approval-of-sarasota-county-commission/",
      "date": "2026-08-28",
      "type": "News coverage"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1838,12 +1929,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-010",
      "label": "Siesta Sand: Task force turns focus to infrastructure, flooding and funding",
      "url": "https://siestasand.us/siesta-key-task-force-turns-focus-to-infrastructure-flooding-and-funding/",
      "date": "2026-09-01",
      "type": "News coverage"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1867,12 +1960,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-010",
      "label": "Siesta Sand: Task force turns focus to infrastructure, flooding and funding",
      "url": "https://siestasand.us/siesta-key-task-force-turns-focus-to-infrastructure-flooding-and-funding/",
      "date": "2026-09-01",
      "type": "News coverage"
     },
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1896,6 +1991,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-056",
      "label": "Siesta Key Beautification Task Force Status Report No. 1 and interim recommendations to the BCC (letter dated Aug. 25, 2026), with the staff liaison's Aug. 26, 2026 transmittal email to the Board",
      "url": null,
      "date": "2026-08-25",
@@ -1919,12 +2015,14 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-061",
      "label": "BREEZE Transit: touring routes, 77 Siesta Islander",
      "url": "https://www.scgov.net/government/breeze-transit/specialty-routes",
      "date": "2026-12-01",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-058",
      "label": "BOCC Agenda \u2014 August 26, 2026",
      "url": null,
      "date": "2026-08-26",
@@ -1948,12 +2046,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-062",
      "label": "Sarasota County Commission: 2026 Board Policy Agenda",
      "url": "https://www.scgov.net/government/county-commission-bcc",
      "date": "2026-09-17",
      "type": "Sarasota County (scgov.net)"
     },
     {
+     "sid": "S-063",
      "label": "Sarasota County FY27 Proposed Budget Workshop Packet",
      "url": null,
      "date": "2026-08-21",
@@ -1977,18 +2077,21 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-064",
      "label": "Sarasota News Leader: With Amendment 3's passage, County leaders talk of action planned",
      "url": "https://sarasotanewsleader.com/with-amendment-3s-passage-county-and-city-of-sarasota-leaders-talk-of-action-already-planned-to-deal-with-ramifications/",
      "date": "2026-11-05",
      "type": "News coverage"
     },
     {
+     "sid": "S-065",
      "label": "Ballotpedia: Florida Amendment 3 (2026) certified result",
      "url": "https://ballotpedia.org/Florida_Amendment_3,_Homestead_Tax_Exemptions,_Property_Assessments,_and_Spending_Restrictions_Amendment_(2026)",
      "date": "2026-11-20",
      "type": "Reference"
     },
     {
+     "sid": "S-033",
      "label": "Herald-Tribune: Sarasota homeowners could get Amendment 3 tax break. But at what cost?",
      "url": "https://www.heraldtribune.com/story/news/local/sarasota/2026/11/23/sarasota-homeowners-could-get-amendment-3-tax-break-but-at-what-cost/92709444007/",
      "date": "2026-11-23",
@@ -2012,6 +2115,7 @@
    "atwell": "outside",
    "sources": [
     {
+     "sid": "S-066",
      "label": "Suncoast Searchlight: After Amendment 3, County will review planned projects",
      "url": "https://suncoastsearchlight.org/sarasota-county-amendment-3-projects/",
      "date": "2026-11-19",
@@ -2035,12 +2139,14 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-041",
      "label": "Sarasota News Leader: Nearly $7.5M left in Ian recovery grant to go to stormwater land",
      "url": "https://sarasotanewsleader.com/nearly-7-5-million-left-out-of-federal-grant-for-hurricane-ian-recovery-to-be-dedicated-to-potential-purchases-of-land-suitable-for-stormwater-initiatives-county-commission-decides/",
      "date": "2026-11-19",
      "type": "News coverage"
     },
     {
+     "sid": "S-042",
      "label": "WWSB: Sarasota County seeks more flexibility to award storm recovery funds",
      "url": "https://www.mysuncoast.com/2026/11/18/sarasota-county-seeks-more-flexibility-award-storm-recovery-funds/",
      "date": "2026-11-18",
@@ -2064,6 +2170,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-049",
      "label": "BCC action agenda, Nov. 4, 2026 (Items 39 and 55)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7038",
      "date": "2026-11-04",
@@ -2087,12 +2194,14 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-067",
      "label": "Rep. Greg Steube: FY2027 appropriations requests (FL-17)",
      "url": "https://steube.house.gov/appropriations-requests-fl-17/",
      "date": "2026-03-13",
      "type": "Federal (House member page)"
     },
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -2116,6 +2225,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-068",
      "label": "Sarasota News Leader: County road improvements surtax program under County Attorney review",
      "url": "https://sarasotanewsleader.com/county-road-improvements-is-latest-penny-sales-tax-program-to-undergo-review-by-county-attorneys-office-to-determine-compliance-with-policies-and-land-use-regulations-in-regard-to-funding",
      "date": "2026-08-27",
@@ -2139,12 +2249,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-069",
      "label": "SKBTF approved minutes, Sept. 25, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/77892/639280005917700000",
      "date": "2026-09-25",
      "type": "Sarasota County (Task Force minutes)"
     },
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -2168,24 +2280,28 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-070",
      "label": "2026-QQ-872 executive summary, quote tabulation and award (Superior Builders Group, PO271002)",
      "url": null,
      "date": "2026-11-09",
      "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 4, 2026)"
     },
     {
+     "sid": "S-024",
      "label": "Solicitation 2026-QQ-872: Brick paver restoration, Siesta Key Village PID (GovTribe)",
      "url": "https://govtribe.com/opportunity/state-local-contract-opportunity/brick-paver-restoration-in-the-siesta-key-village-public-improvement-district-2026qq872",
      "date": "2026-10-30",
      "type": "Procurement listing"
     },
     {
+     "sid": "S-071",
      "label": "RFQ 272922AMS: Countywide brick paver installation, restoration and repair (Civic IQ)",
      "url": "https://civiciq.com/public-rfp/sarasota-county-brick-paver-installation-restoration-and-repair-rfq-272922ams-2026",
      "date": "2026-11-03",
      "type": "Procurement listing"
     },
     {
+     "sid": "S-007",
      "label": "Siesta Sand: Task force tackles transit, utilities and aging Village infrastructure",
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
@@ -2209,18 +2325,21 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-019",
      "label": "BCC minutes, Sept. 22, 2026 (Items 21 and 34)",
      "url": "https://sarasotacounty.granicus.com/MinutesViewer.php?view_id=52&clip_id=6998",
      "date": "2026-09-22",
      "type": "BCC agenda / minutes (Granicus)"
     },
     {
+     "sid": "S-020",
      "label": "Your Observer: Midnight Pass stable enough to make plans",
      "url": "https://www.yourobserver.com/news/2026/sep/28/midnight-pass-stable-make-plans/",
      "date": "2026-09-28",
      "type": "News coverage"
     },
     {
+     "sid": "S-022",
      "label": "County response to a public records request, Item 2: no scope of work, cost estimate, task order or purchase order yet; funding expected from WCIND Grant S-519C",
      "url": null,
      "date": "2026-12-08",
@@ -2244,6 +2363,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-072",
      "label": "Sarasota/Manatee MPO Traffic Watch, week of Nov. 29, 2026",
      "url": "https://www.mympo.org/blog/traffic-watch-for-manatee-and-sarasota-counties-week-of-november-29-2026",
      "date": "2026-11-29",
@@ -2267,6 +2387,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-073",
      "label": "Email from Kim Radtke, Director, Office of Financial Management, to the ledger maintainer (Dec. 2026)",
      "url": null,
      "date": "2026-12",
@@ -2290,12 +2411,14 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-049",
      "label": "BCC agenda and video, Nov. 4, 2026 (Items 39-40)",
      "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7038",
      "date": "2026-11-04",
      "type": "Sarasota County (BCC agenda)"
     },
     {
+     "sid": "S-069",
      "label": "SKBTF approved minutes, Sept. 25, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/77892/639280005917700000",
      "date": "2026-09-25",
@@ -2319,12 +2442,14 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-074",
      "label": "Term Contract SR 2310-02, Siesta Key Village General Custodial Services (High Sources Inc.); PO261686 and PO270054",
      "url": null,
      "date": "2026-11-13",
      "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 4, 2026)"
     },
     {
+     "sid": "S-075",
      "label": "GovTribe: Siesta Key CDP opportunities",
      "url": "https://govtribe.com/jurisdiction/fl-place-siesta-key-cdp-1",
      "date": "2026-12-04",
@@ -2348,6 +2473,7 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-076",
      "label": "City of Sarasota: Two hurricane restoration projects to begin soon",
      "url": "https://www.sarasotafl.gov/News-articles/Two-hurricane-restoration-projects-to-begin-soon",
      "date": "2026-11",
@@ -2371,12 +2497,14 @@
    "atwell": "supporting",
    "sources": [
     {
+     "sid": "S-077",
      "label": "SKBTF approved minutes, Oct. 16, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/78315/639305121064070000",
      "date": "2026-10-16",
      "type": "Sarasota County (Task Force minutes)"
     },
     {
+     "sid": "S-078",
      "label": "SKBTF draft minutes, Nov. 13, 2026 (pending approval)",
      "url": "https://www.scgov.net/home/showpublisheddocument/78380/639317191498770000",
      "date": "2026-11-13",
@@ -2400,6 +2528,7 @@
    "atwell": "core",
    "sources": [
     {
+     "sid": "S-077",
      "label": "SKBTF approved minutes, Oct. 16, 2026",
      "url": "https://www.scgov.net/home/showpublisheddocument/78315/639305121064070000",
      "date": "2026-10-16",
@@ -2812,7 +2941,7 @@
    "reason": "Partly answered Dec. 4, 2026 (PRR-2026-10878): 2026-QQ-872 awarded Nov. 9 to Superior Builders Group, $28,250. Still sought: funding account (PID vs. County) and any RFQ 272922AMS task orders for the Village.",
    "request": "Public records request: award notices, purchase orders and funding source for 2026-QQ-872 and RFQ 272922AMS work in the Village.",
    "custodian": "Public Works records custodian (Transportation)",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10878"
   },
   {
@@ -3070,11 +3199,17 @@
    "reason": "Partly answered Dec. 4, 2026 (PRR-2026-10878): current contract SR 2310-02, $9,700/month, expires Jan. 4, 2027. Still sought: award of the Oct. 2026 successor solicitation and the funding account.",
    "request": "Public records request: award, contract amount and funding account for the Siesta Key Village general custodial services solicitation.",
    "custodian": "Public Works records custodian (Transportation) / Procurement",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10878"
   }
  ],
  "changes": [
+  {
+   "id": "CL-026",
+   "date": "2026-12-10",
+   "change": "Reconciled the current summary and counts to the Gap Register, County request log and displayed ledger rows. Distinguished unresolved questions from pending request items and completed responses, including no-records responses. Corrected the Village custodial agenda summary, dashboard labels, and records-return totals. Preserved source identifiers across editions.",
+   "rows": "Cover; What's Happening; Dashboard; Legend; All Projects; Gap Register; Records Requests; Sources; site summary"
+  },
   {
    "id": "CL-025",
    "date": "2026-12-10",
