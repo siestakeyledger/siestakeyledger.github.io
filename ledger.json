@@ -3078,8 +3078,8 @@
   {
    "id": "CL-025",
    "date": "2026-12-10",
-   "change": "Released v1.7. Updated the release labels; project records, evidence grades, motion statuses and tracker outcomes are unchanged from the working draft.",
-   "rows": "Cover; Dashboard; Change Log"
+   "change": "Released v1.7. Updated workbook version labels and expanded the cover's version-history row so the full note is visible. Project records, evidence grades, motion statuses and tracker outcomes are unchanged from the working draft.",
+   "rows": "Cover; Dashboard; sheet headers; Change Log"
   },
   {
    "id": "CL-024",
