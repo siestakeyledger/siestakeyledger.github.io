@@ -1,11 +1,11 @@
 {
  "question_counts": {
   "unresolved": 44,
-  "pending_coverage": 23
+  "pending_coverage": 15
  },
  "meta": {
-  "version": "v1.7.1",
-  "as_of_long": "December 10, 2026",
+  "version": "v1.7.2",
+  "as_of_long": "December 11, 2026",
   "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Each row carries an evidence grade. Read its citations where available; a row without a citation is not evidence that a claim has been verified. Start with the What's Happening tab.",
   "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger distinguishes documented claims from proposals and claims awaiting support.",
   "cover_principle": "Record what the public record shows, grade it and identify what would answer each open question. Requests for existing County records use Chapter 119, Florida Statutes; not every question has a pending request.",
@@ -13,8 +13,8 @@
   "cover_use": "The maintainer is a member of the Siesta Key Beautification Task Force. This ledger is a one-way public reference compiled from public records; it is not a Task Force work product and is not offered for Task Force action. Members of the public may send corrections with a source. Task Force members should raise corrections or comments at a noticed Task Force meeting rather than by writing to the maintainer or to other members (s. 286.011, F.S.). The ledger and its Change Log are kept as public records.",
   "disclaimer": "Not a Sarasota County or Task Force document. Compiled from public sources and not certified by County staff. Members of the public may send corrections, with a source, to rickmunroePRR@gmail.com.",
   "top_story": {
-   "date": "Dec. 10, 2026",
-   "text": "The Dec. 16 Board agenda asks for direction on a funding source for the proposed Siesta Key Community Master Plan consultant (Item 6). The unsigned Kimley-Horn agreement is capped at $459,000. Staff report no identified funding source and say the consulting work does not appear eligible for Tourist Development Tax funds. Separately, the Dec. 15 consent agenda lists a proposed successor contract for Siesta Key Village custodial services (Item 28). Neither outcome is recorded."
+   "date": "Dec. 11, 2026",
+   "text": "New County records document the Midnight Pass pedestrian bridge contract and separate Village orders for paver repairs ($28,250) and interim custodial work ($25,034.69). The interim order is not the successor custodial award on the Dec. 15 consent agenda. The Dec. 16 master plan item asks the Board for funding direction; no Board outcome is recorded for either agenda item."
   },
   "grades": [
    [
@@ -97,7 +97,7 @@
    "Approved and coming next: the Midnight Pass Road pedestrian bridge replacement (construction planned May-Dec. 2027), the island drainage feasibility study, two sewer projects added to the CIP on Nov. 4, Village paver repairs and custodial services, and the Nora Patterson boardwalk repair.",
    "Planned or proposed: the Siesta Key Community Master Plan (draft Kimley-Horn agreement, up to $459,000), South Siesta beach nourishment (no date), and Task Force recommendations on trolley pullouts, Old Stickney Point Road streetlights and a privately funded Village pilot.",
    "Decisions to watch: the BCC's Dec. 11 policy retreat, the reported Dec. 15 capital review and proposed Village custodial contract (Item 28), the Dec. 16 discussion on how to fund the master plan consultant (Item 6), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
-   "Not yet answered: 44 of 50 questions remain unresolved. Of these, 23 have an item still pending in a filed records request. Counts reflect responses reviewed through Dec. 8; the County\u2019s two Dec. 10 afternoon releases are not included. The County reported no scope or cost yet for Midnight Pass permitting; FEMA records confirmed debris costs but left an obligation-date discrepancy."
+   "Not yet answered: 44 of 50 questions remain unresolved; 15 of those have an item pending in an active County records request. Counts include responses reviewed through Dec. 11. Finance closed its request without an item-specific answer on Stickney Point purchase costs or Amendment 3 program impacts. Those questions remain open."
   ],
   "sections": [
    {
@@ -117,8 +117,8 @@
      ],
      [
       "R03",
-      "The first of two trolley shelters at the Siesta Beach entrance is under construction.",
-      "Stop 1 expected early Dec. 2026; Stop 2 planned June 2027",
+      "Work began at the main Siesta Beach entrance in July. Completion of that shelter has not been verified.",
+      "Second stop near Lake House Circle targets June 2027",
       "Figures conflict (see row)"
      ],
      [
@@ -158,14 +158,14 @@
     "items": [
      [
       "R02",
-      "Replacement of the Midnight Pass Road pedestrian bridge (CIP 95704). Gosalia Concrete Constructors is the recommended low bidder; the BCC award is not yet confirmed.",
-      "Construction planned May-Dec. 2027",
-      "$1,010,392 recommended bid"
+      "The County signed with Gosalia to replace the pedestrian bridge over Grand Canal. Stantec's engineering assignment is separate.",
+      "County signed Dec. 4, 2026; construction planned May-Dec. 2027. No start verified.",
+      "$1,010,392 construction; up to $238,607 engineering"
      ],
      [
       "R09",
       "WSP's island-wide drainage and flooding feasibility study, focused on evacuation routes.",
-      "Approved by the BCC Aug. 25, 2026 (5-0)",
+      "Approved Aug. 25, 2026 (5-0); assignment schedule: 50 weeks from execution",
       "$446,855 not to exceed"
      ],
      [
@@ -182,15 +182,15 @@
      ],
      [
       "N-20",
-      "Repair of hazardous Village brick pavers on Ocean Blvd. (awarded to Superior Builders Group), plus a countywide paver contract.",
-      "Expedited repair awarded Nov. 9, 2026; countywide contract not yet awarded",
-      "$28,250 (expedited repair)"
+      "The County ordered Superior Builders to reset hazardous pavers at five Ocean Blvd. sites. The order does not identify who pays or show the work is finished.",
+      "Awarded Nov. 9; PO issued Nov. 18. No Village task order verified under the separate countywide RFQ.",
+      "$28,250 ordered"
      ],
      [
       "N-25",
-      "High Sources Inc. provides Village custodial services. The successor solicitation closed Oct. 22; the Dec. 15 consent agenda lists a proposed term contract with TFR Cleaning Services, Inc., dba Jan-Pro of Manasota.",
-      "Dec. 15, 2026, Item 28; no Board outcome on record. Current contract ends Jan. 4, 2027.",
-      "$9,700/month"
+      "Separate from the High Sources base contract, the County ordered two daily Village cleaning visits from Boro. TFR/Jan-Pro is the proposed successor, not the interim contractor.",
+      "Boro order: Nov. 4, 2026-Mar. 1, 2027. Proposed successor: Dec. 15, Item 28; no Board outcome verified.",
+      "$9,700/month base; $25,034.69 interim order"
      ],
      [
       "N-26",
@@ -265,7 +265,7 @@
      ],
      [
       "N-27",
-      "Task Force recommendation: streetlights on Old Stickney Point Road.",
+      "The Task Force recommended additional streetlights on Old Stickney Point Road. A 2018 inventory lists existing lights, not the cost of new ones.",
       "Recommended Oct. 16, 2026; listed for the Chair's letter",
       "No estimate"
      ],
@@ -308,7 +308,7 @@
       "N-14",
       "BCC review of unstarted capital projects after Amendment 3. None of the nine projects reported is on Siesta Key.",
       "Tentatively Dec. 15, 2026",
-      "About $203M countywide"
+      "About $203M across nine reported projects"
      ],
      [
       "R25",
@@ -324,9 +324,9 @@
      ],
      [
       "N-15",
-      "The BCC changed the Resilient SRQ plans to allow direct-select infrastructure awards.",
-      "Approved Nov. 18, 2026; public comment and HUD approval pending",
-      "About $7.49M available (Ian)"
+      "The BCC directed staff to prepare amendments that would allow direct-select infrastructure awards.",
+      "Drafting reported Dec. 10; public comment and HUD approval pending",
+      "Current balance not verified"
      ],
      [
       "N-18",
@@ -353,15 +353,15 @@
      ],
      [
       "R15",
-      "The master pump station and force main are in service; the old island wastewater plant was removed.",
-      "In service",
+      "The master pump station and force main are in service. The County accepted the former plant demolition; the separate tank's status is unverified.",
+      "Demolition accepted Dec. 16, 2020",
       "$17.67M (prior-funded)"
      ],
      [
       "R48",
       "The County ended the purchase of the Stickney Point (Sarasota Bay Watersports) park site over a title defect.",
       "Terminated Nov. 4, 2026 (3-2)",
-      "$0 committed"
+      "Pre-termination costs unverified"
      ],
      [
       "N-04",
@@ -415,16 +415,30 @@
    "silo": "A",
    "owner": "Public Works: Transportation & Traffic",
    "project": "Midnight Pass Road Pedestrian Bridge Replacement (CIP #95704)",
-   "amount": "$1,010,392 recommended low bid (engineer's estimate $1,358,732)",
+   "amount": "$1,010,392 construction contract, including 10% contingency; separate engineering assignment up to $238,607",
    "grade": "UPGRADED",
-   "status": "Notice of recommended award signed Aug. 26, 2026: Gosalia Concrete Constructors, low of three bids. BCC award not yet confirmed. Construction planned May-Dec. 2027",
+   "status": "County Administrator executed SR 2861 with Gosalia on Dec. 4, 2026. Construction planned May-Dec. 2027; no notice to proceed or start verified.",
    "phasing": "mid",
    "funding_window": "path-open",
    "instrument": "SURTAX-4",
-   "as_of": "2026-12-05",
-   "notes": "Bids opened July 27, 2026: Gosalia Concrete $1,010,392.00; Timmons Contracting dba Lovin $1,215,919.30; Cathcart Construction $1,776,374.80. All three found responsive; Gosalia found responsible (references and FDOT prequalification checked). The County fact sheet still lists contractor and cost as TBD; the contract award date has not been confirmed.",
+   "as_of": "2026-12-11",
+   "notes": "Gosalia was lowest of three responsive bidders (engineer's estimate $1,358,732); recommended Aug. 26 and signed Nov. 23. The County Administrator signed Dec. 4 under delegated authority, not a separately verified Board vote. SR 2861 allows 120 calendar days for bridge procurement, then 230 to substantial completion after County notice. Stantec's separate WA 240506 covers design, permitting, bid documents and construction-phase engineering for the Grand Canal crossing; its ceiling is not construction spending.",
    "atwell": "core",
    "sources": [
+    {
+     "sid": "S-094",
+     "label": "Executed construction contract SR 2861, IFB 262861MN: Midnight Pass Road Pedestrian Bridge (Gosalia Concrete Constructors)",
+     "url": null,
+     "date": "2026-12-04",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
+    {
+     "sid": "S-092",
+     "label": "Stantec work assignment 240506 under County contract 2020-039: Grand Canal pedestrian bridge design and engineering",
+     "url": null,
+     "date": "2024-10-30",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
     {
      "sid": "S-002",
      "label": "Notice of Recommended Award and bid tabulation, IFB 262861MN (Midnight Pass Road Pedestrian Bridge)",
@@ -459,15 +473,15 @@
    "id": "R03",
    "silo": "A",
    "owner": "Public Works: Transportation & Traffic",
-   "project": "Route 77 trolley shelters (2 stops at Siesta Beach entrance)",
-   "amount": "$450K SB / $596K NB",
+   "project": "Route 77 trolley shelters: Siesta Beach entrance and Lake House Circle (CIP 74502-9)",
+   "amount": "County fact sheet: $93,910 design; $26,346 construction. Two-stop total unresolved; figures conflict.",
    "grade": "CONTRADICTED",
-   "status": "Stop 1 under construction since July 2026, completion expected early Dec. 2026; Stop 2 planned June 2027",
+   "status": "Eastbound park entrance: work began July 2026; early December completion not confirmed. Westbound near Lake House Circle (stop 638): in design/permitting; target June 2027.",
    "phasing": "mid",
    "funding_window": "path-open",
-   "instrument": "TDT",
-   "as_of": "2026-12-04",
-   "notes": "SB: summer 2026; NB: early 2027. Amount conflict: County fact sheet lists design $93,910 and construction contract $26,346 (Mailloux & Sons); earlier reporting and this ledger carried $450K SB / $596K NB. See Gap Register",
+   "instrument": "COUNTY-CIP",
+   "as_of": "2026-12-11",
+   "notes": "The County names Kimley-Horn (design) and Mailloux & Sons (construction) and credits the one-cent sales tax without giving a funding split. Earlier $450K/$596K stop figures are unverified. The Dec. 11 release contains no matching two-stop budget, contracts or FDOT LAP agreement. Stantec's agreement is for the Grand Canal bridge (R02), not the shelters. See GR-N03.",
    "atwell": "core",
    "sources": [
     {
@@ -574,12 +588,12 @@
    "project": "WSP drainage / watershed studies (SK)",
    "amount": "$446,855 not-to-exceed (WA 250577)",
    "grade": "GOOD-VERIFIED",
-   "status": "Feasibility study approved by BCC Aug. 25, 2026 (Item 40, 5-0); WSP under Contract 2022-150",
+   "status": "Approved by BCC Aug. 25, 2026 (Item 40, 5-0); WA 250577 signed Aug. 26; 50-week contract schedule from execution",
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "Priced deliverables and CIP recommendations expected. Same study as Task Force recommendation N-02. Seven named study areas; Garden Lane (N-06) is not one of them",
+   "as_of": "2026-12-11",
+   "notes": "Exhibits A\u2013C give scope, schedule and fees; seven areas named, up to 15 total. Garden Lane (N-06) is not among the seven. A purchase order is required before work starts; funding account, actual progress, payments and later amendments not established. Same study as N-02.",
    "atwell": "core",
    "sources": [
     {
@@ -595,6 +609,13 @@
      "url": "https://sarasotanewsleader.com/siesta-key-drainage-study-plans-win-approval-of-sarasota-county-commission/",
      "date": "2026-08-28",
      "type": "News coverage"
+    },
+    {
+     "sid": "S-082",
+     "label": "Sarasota County and WSP USA: signed Work Assignment 250577, Contract 2022-150 (Exhibits A\u2013C)",
+     "url": null,
+     "date": "2026-08-26",
+     "type": "Public record: County records release PRR-2026-10880 (Dec. 11, 2026)"
     }
    ]
   },
@@ -659,14 +680,14 @@
    "silo": "B",
    "owner": "Public Works: Stormwater",
    "project": "Street sweeping \u2014 SK routes (O&M)",
-   "amount": "Not published at island level",
+   "amount": "Islandwide annual cost not established",
    "grade": "HELD",
-   "status": "Cadence & annual cost for SK routes not published separately",
+   "status": "SR 2645 baseline: listed Siesta Key connector routes 12 sweeps/year; listed residential routes 8/year",
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "SEU",
-   "as_of": "2026-12-04",
-   "notes": "On 8/14 agenda for staff update. Task Force asked for biweekly sweeping on SK routes (Aug. 2026); see N-08. Task Force motions: M-07, M-08.",
+   "as_of": "2026-12-10",
+   "notes": "Contract rates: connector $35/mile; residential $32.50/mile. $1,081,998 is the countywide three-year ceiling, not island spending. Current island mileage, actual spending and any permanent increase were not established. See N-08 and motions M-07/M-08.",
    "atwell": "core",
    "sources": [
     {
@@ -675,6 +696,13 @@
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
      "type": "News coverage"
+    },
+    {
+     "sid": "S-080",
+     "label": "Sarasota County street sweeping term contract SR 2645, Bomac Construction Services Inc. dba GH Street Sweeping",
+     "url": null,
+     "date": "2025-08-27",
+     "type": "Public record: County records release PRR-2026-10880 (Dec. 10, 2026)"
     }
    ]
   },
@@ -730,12 +758,12 @@
    "project": "SK Master Pump Station & Force Main (incl. lift-station rehab)",
    "amount": "$17.67M near-term CIP (prior-funded) \u00b7 $3.62M related rehab design \u00b7 $37M program-to-date historical (informational)",
    "grade": "CORRECTED",
-   "status": "Master pump station and force main in service; legacy SK wastewater plant demolished around 2020 per County spill log",
+   "status": "Master pump station and force main in service; County accepted legacy wastewater plant demolition Dec. 16, 2020 (CIP 88045)",
    "phasing": "mid",
    "funding_window": "funded",
    "instrument": "SURTAX-4",
-   "as_of": "2026-12-04",
-   "notes": "Vintage-split per audit 8/24/2026: near-term CIP vs. rehab design vs. historical total. Historical $37M is program-to-date, not new capital. Source: Siesta Sand (WWTP decommissioning coverage). v0.1 status relied on a 2018 article; corrected in v1.0. Completion record for demolition and status of the 2-MG tank remain open",
+   "as_of": "2026-12-10",
+   "notes": "Historical $37M is program-to-date, not new capital. Final acceptance covers Cross Construction Services' demolition contract (PO 203058). The 2-MG tank was a bid alternate; the release does not establish its award or demolition. Capital Projects reported no tank-status documentation (PRR-2026-10881); physical status unverified.",
    "atwell": "supporting",
    "sources": [
     {
@@ -765,6 +793,27 @@
      "url": null,
      "date": "2026-04-29",
      "type": "County CIP data extract"
+    },
+    {
+     "sid": "S-083",
+     "label": "Sarasota County Notice of Final Acceptance: Siesta Key WRF Demolition (CIP 88045, PO 203058)",
+     "url": null,
+     "date": "2020-12-16",
+     "type": "Public record: County records release PRR-2026-10881 (Dec. 10, 2026)"
+    },
+    {
+     "sid": "S-084",
+     "label": "Siesta Key WRF Demolition conformed plans (Bid 201948RP): 2-MG reservoir shown as alternate",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records release PRR-2026-10881 (Dec. 10, 2026)"
+    },
+    {
+     "sid": "S-085",
+     "label": "Siesta Key WRF Demolition conformed specifications (Bid 201948RP): 2-MG tank demolition, Alternate 1",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records release PRR-2026-10881 (Dec. 10, 2026)"
     }
    ]
   },
@@ -972,8 +1021,8 @@
    "phasing": "mid",
    "funding_window": "funded",
    "instrument": "MSTU",
-   "as_of": "2026-12-04",
-   "notes": "Two orders of magnitude below the $30M capital ask (R27). Replaces the unsourced ~$275K/yr figure carried in v0.1. Fund spending exceeds the levy; reserve use unconfirmed (GR-22). Task Force motions: M-09 (failed 8/14/2026), M-17 (withdrawn 11/13/2026).",
+   "as_of": "2026-12-11",
+   "notes": "Replaces the unsourced ~$275K/yr figure in v0.1. Tentative spending exceeds the levy; reserve use is unconfirmed. On Dec. 10 the County referred the revenue inquiry to the FY27 Adopted Budget, Appendix: Summary of Funds. The Dec. 8 Clerk and Comptroller referral for the beginning fund balance is separate. No adopted amounts were verified in this review (GR-22). Task Force motions: M-09 (failed 8/14/2026), M-17 (withdrawn 11/13/2026).",
    "atwell": "core",
    "sources": [
     {
@@ -982,6 +1031,20 @@
      "url": "https://www.scgov.net/home/showpublisheddocument/76831/639234481086170000",
      "date": "2026-09-09",
      "type": "Sarasota County (scgov.net)"
+    },
+    {
+     "sid": "S-086",
+     "label": "Sarasota County FY2027 Adopted Budget, Appendix: Summary of Funds (County referral)",
+     "url": "https://www.scgov.net/home/showpublisheddocument/78343/639310457265700000",
+     "date": "2026-12-11",
+     "type": "County budget document"
+    },
+    {
+     "sid": "S-087",
+     "label": "Sarasota County Office of Financial Management response to PRR-2026-10884 (Dec. 10, 2026)",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records request response"
     }
    ]
   },
@@ -1008,14 +1071,21 @@
    "project": "Village landscaping / environment / cleanliness (capital)",
    "amount": "\u2014",
    "grade": "HELD",
-   "status": "County pursuing an expedited paver hazard repair (2026-QQ-872) plus a countywide paver contract; see N-20",
+   "status": "County ordered localized paver repairs under PO271002. The order does not fund a broader Village capital program; see N-20.",
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "PRIVATE",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-11",
    "notes": "Each capital asset requires an O&M owner, recurring cost, and reserve. County Engineer told the Task Force (Oct. 16) the Village pavers are past repair in places; warning signs placed Task Force motions: M-09.",
    "atwell": "core",
    "sources": [
+    {
+     "sid": "S-095",
+     "label": "Purchase order PO271002 to Superior Builders Group: Village brick paver restoration, 2026-QQ-872",
+     "url": null,
+     "date": "2026-11-18",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
     {
      "sid": "S-024",
      "label": "Solicitation 2026-QQ-872: Brick paver restoration, Siesta Key Village PID (GovTribe)",
@@ -1309,12 +1379,12 @@
    "project": "CDBG-DR Round 2 (2024 Storms) unallocated pool \u2014 island-eligible view",
    "amount": "$18,686,248 unallocated as of May 5, 2026; post-August residual not published",
    "grade": "HELD",
-   "status": "Nov. 18, 2026: BCC 5-0 amended Ian and 2024 Storms action plans to allow direct-select infrastructure awards (pending comment and HUD)",
+   "status": "Nov. 18 BCC vote authorized issuing proposed direct-select amendments; County said drafts were in preparation Dec. 10",
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "CDBG-DR",
-   "as_of": "2026-12-04",
-   "notes": "Urgent Need pathway does not count against 70% LMI test. Primary source: 2024storms.resilientsrq.net/board-activity confirms verbatim 5/5/2026 Item 38.B language and dollar amount. Program-cap history from same page: Dredging $30M (11/18/2025 Item 40), Infrastructure/Public Facilities $57.09M (12/16/2025 Item 53), Multifamily Affordable Housing $30M (1/13/2026 Item 43), Ekos Cocoanut discussion $3.08M (3/3/2026 Item 42.C). BCC has yet to vote on how to direct the $18.69M remainder. ; 2026-08-27: partly retired by 8/26 vote (N-04) \u2014 see GR-A34 for the post-8/26 Resilient SRQ balance question. If the $15.611M River Road redirect came from this pool, the residual would be about $3.08M (unconfirmed) Task Force motions: M-06.",
+   "as_of": "2026-12-11",
+   "notes": "The May 5 figure is historical; see N-04 for the Aug. 26 River Road redirect. The County reported Dec. 10 that both amendments were being drafted for later public comment. No current balance, effective rule change or award was established (GR-A34). Published program caps: Dredging $30M; Infrastructure/Public Facilities $57.09M; Multifamily Affordable Housing $30M. The Urgent Need pathway does not count against the 70% LMI test. Task Force motion: M-06.",
    "atwell": "outside",
    "sources": [
     {
@@ -1337,6 +1407,20 @@
      "url": "https://2024storms.resilientsrq.net/board-activity",
      "date": "2026-08-24",
      "type": "Resilient SRQ (scgov.net)"
+    },
+    {
+     "sid": "S-087",
+     "label": "Sarasota County Office of Financial Management response to PRR-2026-10884 (Dec. 10, 2026)",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records request response"
+    },
+    {
+     "sid": "S-088",
+     "label": "Resilient SRQ 2024 Storms Action Plan and amendment history",
+     "url": "https://2024storms.resilientsrq.net/action-plan",
+     "date": "2026-12-11",
+     "type": "Resilient SRQ (Sarasota County)"
     }
    ]
   },
@@ -1572,8 +1656,8 @@
    "phasing": "long",
    "funding_window": "funded",
    "instrument": "MSTU",
-   "as_of": "2026-12-04",
-   "notes": "Added per audit 8/24/2026. The only island-specific taxing districts are this Lighting District and the Village PID. Task Force motions: M-16.",
+   "as_of": "2026-12-11",
+   "notes": "Ord. 82-95 defines the district on unincorporated Siesta Key; the County supplied boundary maps. FPL's 2018 conversion plan covers 296 fixtures districtwide and projects $3,264.84 in annual savings (9.84%). Neither projected savings nor FY27 district revenue is funding committed to new Old Stickney Point Road lights (N-27; motion M-16).",
    "atwell": "core",
    "sources": [
     {
@@ -1589,6 +1673,13 @@
      "url": "https://www.sarasotataxcollector.gov/docs/2025Millage",
      "date": "2025",
      "type": "Sarasota County Tax Collector"
+    },
+    {
+     "sid": "S-093",
+     "label": "Siesta Key Lighting District: ordinances, maps and 2018 FPL LED agreement, inventory and plan",
+     "url": null,
+     "date": "2026-12-02",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
     }
    ]
   },
@@ -1642,14 +1733,14 @@
    "silo": "F",
    "owner": "Planning & Development Services",
    "project": "Sarasota Bay Watersports / Stickney Point public park (1500 Stickney Pt Rd) \u2014 mainland gateway (adjacency)",
-   "amount": "$0 committed ($18.1M purchase terminated)",
+   "amount": "$18.1M purchase terminated; pre-termination costs unverified",
    "grade": "CLOSED",
    "status": "BCC voted 3-2 on Nov. 4, 2026 to terminate the purchase over a USACE canal-easement title defect",
    "phasing": "long",
    "funding_window": "no-path",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "Added per audit 8/24/2026 as adjacency cross-reference. 2.04-acre site adjacent to South Bridge, includes bay frontage, docks, dockage; preliminary concept: boat launch, park, 20-30 wet slips. Included to acknowledge functional gateway role, not to claim island capital. Prior authorizations conflict: $21.36M (Feb. 10) in v0.1 vs. $20.77M borrowing approved May 5 (Siesta Sand). County could revisit if clear title is delivered",
+   "as_of": "2026-12-11",
+   "notes": "The 2.04-acre site adjoins the South Bridge; this row does not claim island capital. The purchase termination does not establish whether deposits, due diligence or borrowing costs were incurred (GR-N10). Earlier reported authorizations differ: $21.36M (Feb. 10) in v0.1 vs. $20.77M borrowing approved May 5 (Siesta Sand).",
    "atwell": "core",
    "sources": [
     {
@@ -1742,14 +1833,14 @@
    "silo": "B",
    "owner": "Task Force Recommendations",
    "project": "SK2026-002: Fund SK Watershed Management Plan feasibility study (WA 250577)",
-   "amount": "$446,855",
+   "amount": "$446,855 not-to-exceed",
    "grade": "GOOD-VERIFIED",
-   "status": "Approved by BCC Aug. 25, 2026 (Item 40, 5-0)",
+   "status": "Approved by BCC Aug. 25, 2026 (Item 40, 5-0); WA 250577 signed Aug. 26; 50-week contract schedule from execution",
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-07",
-   "notes": "Stormwater Director Ben Quartermaine briefed the Task Force 8/14/2026. Work assignment number corrected from 250527 to 250577. Same study as R09. Task Force motions: M-06, M-07. The Aug. 25 letter cites WA 250527 and reached the Board by email on Aug. 26, the day after the Aug. 25 BCC approval.",
+   "as_of": "2026-12-11",
+   "notes": "The Aug. 25 Task Force letter used WA 250527 and reached the Board on Aug. 26. The signed WA confirms 250577. The contract ceiling is not a payment, and the 50-week schedule is not evidence of actual progress. See R09 and motions M-06/M-07.",
    "atwell": "core",
    "sources": [
     {
@@ -1772,6 +1863,13 @@
      "url": null,
      "date": "2026-08-25",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
+    },
+    {
+     "sid": "S-082",
+     "label": "Sarasota County and WSP USA: signed Work Assignment 250577, Contract 2022-150 (Exhibits A\u2013C)",
+     "url": null,
+     "date": "2026-08-26",
+     "type": "Public record: County records release PRR-2026-10880 (Dec. 11, 2026)"
     }
    ]
   },
@@ -1782,12 +1880,12 @@
    "project": "SK2026-003: Reserve Resilient SRQ funds for WA 250577 implementation",
    "amount": "\u2014",
    "grade": "HELD",
-   "status": "Recommended; a BCC direct-select path now exists (Nov. 18, pending HUD), but the Board signaled leftover Ian funds toward mainland stormwater land",
+   "status": "Recommended; proposed direct-select path awaits public comment and HUD approval. No reservation verified.",
    "phasing": "near",
-   "funding_window": "funded",
+   "funding_window": "path-time-sensitive",
    "instrument": "CDBG-DR",
-   "as_of": "2026-12-07",
-   "notes": "The Aug. 26 vote redirected $16.7M in residuals to River Road. The post-Aug. 26 Resilient SRQ balance is open (GR-A34). WA number corrected from 250527. Task Force motions: M-06.",
+   "as_of": "2026-12-11",
+   "notes": "The Aug. 26 vote redirected $16.7M in residuals to River Road. The Board discussed using remaining Ian funds for mainland stormwater land. The County reported Dec. 10 that draft amendments were in preparation (N-15); the current balances and funding for SK2026-003 remain unverified (GR-A34). WA number corrected from 250527. Task Force motion: M-06.",
    "atwell": "core",
    "sources": [
     {
@@ -1810,6 +1908,13 @@
      "url": null,
      "date": "2026-08-25",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
+    },
+    {
+     "sid": "S-087",
+     "label": "Sarasota County Office of Financial Management response to PRR-2026-10884 (Dec. 10, 2026)",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records request response"
     }
    ]
   },
@@ -1951,12 +2056,12 @@
    "project": "SK street sweeping frequency study",
    "amount": "\u2014",
    "grade": "HELD",
-   "status": "Task Force asked for biweekly sweeping; County response not published",
+   "status": "County staff preliminarily reviewed possible biweekly sweeping on selected routes; no executed amendment verified",
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "SEU",
-   "as_of": "2026-12-07",
-   "notes": "Study scope, timeline, and cost not stated. Related to Row 13. Additional street sweeping reported as a response (Siesta Sand, Nov. 1, 2026). Task Force motions: M-08.",
+   "as_of": "2026-12-10",
+   "notes": "Staff sought cost and discussed amending SR 2645 for selected multifamily and busy commercial areas. No completed study, cost estimate, effective date or recurring biweekly service was established. See R13 and motion M-08.",
    "atwell": "core",
    "sources": [
     {
@@ -1972,6 +2077,13 @@
      "url": null,
      "date": "2026-08-25",
      "type": "Public record: County records release PRR-2026-10883 (Dec. 7, 2026)"
+    },
+    {
+     "sid": "S-081",
+     "label": "Sarasota County Aug. 17\u201325, 2026 correspondence on biweekly sweeping and possible SR 2645 amendment",
+     "url": null,
+     "date": "2026-08-25",
+     "type": "Public record: County records release PRR-2026-10880 (Dec. 10, 2026)"
     }
    ]
   },
@@ -2066,14 +2178,14 @@
    "silo": "F",
    "owner": "Office of Financial Management",
    "project": "Amendment 3 (2026): County property-tax revenue loss",
-   "amount": "-$46,851,464 FY28; about -$87.09M FY29 (countywide)",
+   "amount": "Projected countywide losses: about $46.85M FY28; $87.09M FY29",
    "grade": "GOOD-VERIFIED",
    "status": "Approved by voters Nov. 3, 2026 (61.98% statewide; 62.6% Sarasota); effective Jan. 1, 2027",
    "phasing": "near",
    "funding_window": "path-time-sensitive",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "County holding about 250 vacancies; letters warn funding may not continue past Sept. 30, 2027. Herald-Tribune reports $85.1M for the first year; the County's FY28/FY29 figures are used here. Cited by County staff as a reason for declining to take part in this ledger (N-23)",
+   "as_of": "2026-12-11",
+   "notes": "County holding about 250 vacancies; notices warn of potential, not decided, funding reductions after Sept. 30, 2027. The displayed figures are Aug. 21 County staff forecasts, not actual losses; the Herald-Tribune reported a separate $85.1M first-year estimate. No Siesta Key program-level impact was verified in the County's Dec. 10 response (GR-N13).",
    "atwell": "supporting",
    "sources": [
     {
@@ -2096,6 +2208,13 @@
      "url": "https://www.heraldtribune.com/story/news/local/sarasota/2026/11/23/sarasota-homeowners-could-get-amendment-3-tax-break-but-at-what-cost/92709444007/",
      "date": "2026-11-23",
      "type": "News coverage"
+    },
+    {
+     "sid": "S-091",
+     "label": "Your Observer: Aug. 21 workshops and County Amendment 3 fiscal projections",
+     "url": "https://www.yourobserver.com/news/2026/aug/25/sarasota-county-budget-amendment-three",
+     "date": "2026-08-25",
+     "type": "News coverage"
     }
    ]
   },
@@ -2104,14 +2223,14 @@
    "silo": "F",
    "owner": "Board of County Commissioners",
    "project": "Dec. 15, 2026 BCC review of unstarted capital projects (Amendment 3)",
-   "amount": "About $203M across nine projects (none on Siesta Key)",
+   "amount": "About $203M summed from nine reported projects; none reported on Siesta Key",
    "grade": "GOOD-VERIFIED",
    "status": "Scheduled (tentative) for Dec. 15, 2026",
    "phasing": "near",
    "funding_window": "path-time-sensitive",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "Watch row: check the posted agenda for any SK line items (Village pavers, master plan, transit amenities). Total is the sum of reported figures",
+   "as_of": "2026-12-11",
+   "notes": "The nine projects and amounts were reported Nov. 19; the sum is not a County budget total. The Dec. 15 agenda lists Item 52, Vertical Capital Projects, but its correspondence to the reported nine-project review was not verified. No Siesta Key program-level impact was verified (GR-N13).",
    "atwell": "outside",
    "sources": [
     {
@@ -2128,14 +2247,14 @@
    "silo": "H",
    "owner": "Board of County Commissioners",
    "project": "Resilient SRQ action-plan amendments: BCC direct-select awards (Ian + 2024 Storms)",
-   "amount": "About $7.49M available (Ian); 2024 Storms residual unpublished",
+   "amount": "$7.49M Ian balance discussed Nov. 18; current Ian and 2024 Storms balances unverified",
    "grade": "PROGRAMMED",
-   "status": "Approved 5-0 Nov. 18, 2026; 30-day comment and HUD approval pending",
+   "status": "BCC voted 5-0 Nov. 18 to authorize issuing amendments. Drafting reported Dec. 10; public comment and HUD approval remain pending.",
    "phasing": "near",
    "funding_window": "path-time-sensitive",
    "instrument": "CDBG-DR",
-   "as_of": "2026-12-04",
-   "notes": "Only open federal-recovery path for SK stormwater implementation (see N-03, R34). Board signaled Ian funds toward Gulf Gate or Smith properties",
+   "as_of": "2026-12-11",
+   "notes": "County response Dec. 10: Ian and 2024 Storms amendments are being drafted for later public comment. No draft or updated balance was supplied. The Board discussed Ian funds for Gulf Gate or Smith properties; no funding for Siesta Key stormwater implementation is established by this response (N-03, R34, GR-A34).",
    "atwell": "supporting",
    "sources": [
     {
@@ -2151,6 +2270,34 @@
      "url": "https://www.mysuncoast.com/2026/11/18/sarasota-county-seeks-more-flexibility-award-storm-recovery-funds/",
      "date": "2026-11-18",
      "type": "News coverage"
+    },
+    {
+     "sid": "S-087",
+     "label": "Sarasota County Office of Financial Management response to PRR-2026-10884 (Dec. 10, 2026)",
+     "url": null,
+     "date": "2026-12-10",
+     "type": "Public record: County records request response"
+    },
+    {
+     "sid": "S-088",
+     "label": "Resilient SRQ 2024 Storms Action Plan and amendment history",
+     "url": "https://2024storms.resilientsrq.net/action-plan",
+     "date": "2026-12-11",
+     "type": "Resilient SRQ (Sarasota County)"
+    },
+    {
+     "sid": "S-089",
+     "label": "Resilient SRQ Hurricane Ian Action Plan and amendment history",
+     "url": "https://www.resilientsrq.net/action-plan",
+     "date": "2026-12-11",
+     "type": "Resilient SRQ (Sarasota County)"
+    },
+    {
+     "sid": "S-090",
+     "label": "BCC action agenda, Nov. 18, 2026 (Item 5.C, Hurricane Ian CDBG-DR)",
+     "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7043",
+     "date": "2026-11-18",
+     "type": "BCC agenda / minutes (Granicus)"
     }
    ]
   },
@@ -2271,14 +2418,28 @@
    "project": "Village paver hazard repair: expedited quote 2026-QQ-872 + countywide RFQ 272922AMS",
    "amount": "$28,250 awarded (2026-QQ-872); countywide contract value not published",
    "grade": "UPGRADED",
-   "status": "2026-QQ-872 awarded Nov. 9, 2026 to Superior Builders Group (PO271002); RFQ 272922AMS award not published",
+   "status": "Expedited repair awarded Nov. 9, 2026; County issued PO271002 to Superior Builders Group Nov. 18. No award or Village task order under RFQ 272922AMS verified.",
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "TBD",
-   "as_of": "2026-12-05",
-   "notes": "Four quotes received Nov. 5, 2026: Superior Builders Group $28,250; Mailloux and Sons $30,400; Elite Concrete USA $35,000; Janus Construction $38,480. Scope: reset and restore up to 800 sq ft of brick pavers at five Ocean Blvd. locations (5039, 5140-5148, 5208, 5218, 5250). Funding split between PID and County funds not shown in the records released. Related to R24. RFQ 272922AMS responses were due Dec. 3, 2026 (three-year contractor pool).",
+   "as_of": "2026-12-11",
+   "notes": "Four priced quotes by Nov. 5: Superior $28,250; Mailloux and Sons $30,400; Elite Concrete USA $35,000; Janus $38,480. The Nov. 18 order covers resetting pavers, restoring accessible grades and compacting joint sand at five Ocean Blvd. sites (up to 800 sq ft). It names the PID location, not the funding account. No completion, payment or Village task order under the separate countywide RFQ is documented here.",
    "atwell": "core",
    "sources": [
+    {
+     "sid": "S-095",
+     "label": "Purchase order PO271002 to Superior Builders Group: Village brick paver restoration, 2026-QQ-872",
+     "url": null,
+     "date": "2026-11-18",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
+    {
+     "sid": "S-096",
+     "label": "2026-QQ-872 standalone evaluation tabulation: four priced quotes for Village paver restoration",
+     "url": null,
+     "date": "2026-11-09",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
     {
      "sid": "S-070",
      "label": "2026-QQ-872 executive summary, quote tabulation and award (Superior Builders Group, PO271002)",
@@ -2430,17 +2591,38 @@
    "id": "N-25",
    "silo": "E",
    "owner": "Public Works: Transportation & Traffic",
-   "project": "Siesta Key Village general custodial services (current contract + successor solicitation)",
-   "amount": "$9,700/month current contract (not to exceed $240,000, initial two-year term)",
+   "project": "Siesta Key Village custodial services: base contract, interim services and proposed successor",
+   "amount": "$9,700/month High Sources base rate; $25,034.69 Boro interim order; successor price not established",
    "grade": "UPGRADED",
-   "status": "Current contract SR 2310-02 (High Sources Inc.) expires Jan. 4, 2027; successor solicitation closed Oct. 22, 2026, award not yet in the record",
+   "status": "High Sources base contract lists Jan. 4, 2027 expiry. Separate Boro order covers temporary service Nov. 4, 2026-Mar. 1, 2027. TFR/Jan-Pro successor is proposed for Dec. 15, Item 28; no Board outcome verified.",
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "TBD",
-   "as_of": "2026-12-05",
-   "notes": "Contract SR 2310-02 (bid 222310NL) with High Sources Inc.: $9,700 per month plus $22/hour for additional work; not to exceed $240,000 for the initial two-year term, with up to two one-year renewals. FY26 purchase order PO261686 (Jan. 22, 2026): $87,300 for Jan.-Sept. 2026. Change order PO270054 (Nov. 13, 2026): $19,400. Contract expires Jan. 4, 2027. The award of the Oct. 2026 successor solicitation and the funding account are still sought (GR-N23).",
+   "as_of": "2026-12-11",
+   "notes": "High Sources SR 2310-02: $240,000 initial two-year ceiling; PO261686 $87,300, replacement PO270054 $19,400. Under separate parks contract SR 2277, PO270873 orders Boro visits by 10 a.m. and 2 p.m. daily, including holidays; it is not the successor award or proof of payment. Dec. 15 agenda Item 28 proposes TFR Cleaning Services dba Jan-Pro of Manasota through May 31, 2028, not to exceed budgeted funds (S-079). Executed successor, dollar amount and funding account not established.",
    "atwell": "core",
    "sources": [
+    {
+     "sid": "S-097",
+     "label": "PO270873 to Boro Building and Property Maintenance: Siesta Key Village interim custodial services",
+     "url": null,
+     "date": "2026-10-30",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
+    {
+     "sid": "S-098",
+     "label": "Parks facilities custodial term contract SR 2277, Greenscape Enterprises dba Boro Building and Property Maintenance",
+     "url": null,
+     "date": "2022-12-13",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
+    {
+     "sid": "S-099",
+     "label": "Signed new-asset custodial quotes under SR 2277, Exhibit A, sec. 16.C: first and second Village service",
+     "url": null,
+     "date": "2026-10-30",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
+    },
     {
      "sid": "S-074",
      "label": "Term Contract SR 2310-02, Siesta Key Village General Custodial Services (High Sources Inc.); PO261686 and PO270054",
@@ -2486,14 +2668,14 @@
    "silo": "A",
    "owner": "Public Works: Transportation & Traffic",
    "project": "Old Stickney Point Road streetlights (Siesta Key Lighting District)",
-   "amount": "No estimate",
+   "amount": "No estimate for additional corridor lights in the release",
    "grade": "PROPOSED",
-   "status": "Task Force recommended Oct. 16, 2026 (unanimous); listed Nov. 13, 2026 for the Chair's letter to the BCC",
+   "status": "Recommended unanimously Oct. 16, 2026; listed for the Chair's letter Nov. 13. No new installation or funding approval established.",
    "phasing": "near",
    "funding_window": "unknown",
    "instrument": "TBD",
-   "as_of": "2026-10-16",
-   "notes": "Motion proposed using existing FPL infrastructure where possible. Public comment on Oct. 16 and Nov. 13 raised pedestrian safety. Lighting District boundary and cost not published (GR-N22). Task Force motions: M-16.",
+   "as_of": "2026-12-11",
+   "notes": "The 2018 FPL inventory lists lights in the 1200 and 1300 blocks of Old Stickney Point Road and at Sabal Drive. It does not show current conditions or work under motion M-16. Ord. 82-95 Exhibit A names Stickney Point Road, not Old Stickney Point Road; the map does not authorize an extension. No corridor estimate was supplied (GR-N22).",
    "atwell": "supporting",
    "sources": [
     {
@@ -2509,6 +2691,13 @@
      "url": "https://www.scgov.net/home/showpublisheddocument/78380/639317191498770000",
      "date": "2026-11-13",
      "type": "Sarasota County (Task Force minutes)"
+    },
+    {
+     "sid": "S-093",
+     "label": "Siesta Key Lighting District: ordinances, maps and 2018 FPL LED agreement, inventory and plan",
+     "url": null,
+     "date": "2026-12-02",
+     "type": "Sarasota County public records release, PRR-2026-10878 (Dec. 11, 2026)"
     }
    ]
   },
@@ -2558,10 +2747,10 @@
    ],
    "owner": "Public Works: Stormwater",
    "claim": "Street sweeping \u2014 SK routes (O&M) island-allocation",
-   "reason": "Island-allocated sweeping O&M not published",
-   "request": "Public records request: provide island-level SK share of street sweeping O&M and the frequency study underway.",
+   "reason": "Dec. 10 release: SR 2645 lists Siesta Key assets and baseline frequency and rates. Current mileage, actual service, schedule changes and island spending remain unverified.",
+   "request": "Public records request: current Siesta Key route schedules and mileage, change orders and any existing island-level work or invoice records.",
    "custodian": "Public Works records custodian (Stormwater)",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10880"
   },
   {
@@ -2585,10 +2774,10 @@
    ],
    "owner": "Public Works: Stormwater",
    "claim": "SK street sweeping frequency study \u2014 scope/timeline/cost",
-   "reason": "Task Force asked for biweekly sweeping (Aug. 2026); only qualitative statements published",
-   "request": "Public records request: FY26 and FY27 street-sweeping schedules, mileage and cost for SK routes, and any change made after the Aug. 2026 Task Force request.",
+   "reason": "Dec. 10 release: Aug. 17\u201325 staff correspondence documents a preliminary amendment review, not a completed study, cost estimate or adopted change.",
+   "request": "Public records request: any study, cost estimate, follow-up correspondence or signed amendment for the proposed frequency increase.",
    "custodian": "Public Works records custodian (Stormwater)",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10880"
   },
   {
@@ -2809,11 +2998,11 @@
    ],
    "owner": "Office of Financial Management",
    "claim": "2024 Storms CDBG-DR residual after the Aug. 2026 $15.611M redirect; viability of SK2026-003",
-   "reason": "2024 Storms page still shows the May 5 figure ($18,686,248). Nov. 18 amendments create a direct-select path pending HUD",
+   "reason": "Dec. 10 County response: Ian and 2024 Storms amendments were being drafted for later public comment. No draft or current balance by program was provided. The portal shows Completed; the balance and funding path remain unverified.",
    "request": "Public records request: current unallocated balance by Resilient SRQ program (Ian and 2024 Storms) after Aug. 26 and Nov. 18, 2026 actions, and the draft substantial amendments.",
    "custodian": "Office of Financial Management records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10884"
+   "status": "partial",
+   "county_request": "PRR-2026-10884 (County completed; gap unresolved)"
   },
   {
    "id": "GR-47",
@@ -2874,11 +3063,11 @@
    ],
    "owner": "Office of Financial Management",
    "claim": "Village PID FY27: $189,995 levy vs. $515,799 fund spending; replaces SKVMC ~$275K figure",
-   "reason": "Partly answered Dec. 8, 2026 (PRR-2026-10884): the County says it is not the custodian of the beginning fund balance and refers that part to the Clerk of the Circuit Court and County Comptroller. Revenue, expenditure and reserve detail still in process.",
+   "reason": "Dec. 8: the County referred the beginning fund balance to the Clerk and Comptroller. Dec. 10: the County directed the revenue inquiry to the FY27 Adopted Budget, Appendix: Summary of Funds. Adopted amounts, expenditure detail and reserves were not verified in this review.",
    "request": "Public records request: FY27 Siesta Key Village PID fund summary showing beginning fund balance, revenue by source, expenditures by category and reserve.",
    "custodian": "Office of Financial Management; beginning fund balance: Clerk of the Circuit Court and County Comptroller",
    "status": "partial",
-   "county_request": "PRR-2026-10884"
+   "county_request": "PRR-2026-10884 (County completed; gap unresolved)"
   },
   {
    "id": "GR-A04",
@@ -2911,7 +3100,7 @@
    ],
    "owner": "Public Works: Transportation & Traffic",
    "claim": "Pedestrian bridge (CIP 95704) construction award: bidder, amount, date",
-   "reason": "Answered Dec. 4, 2026 by PRR-2026-10878: Notice of Recommended Award (Aug. 26, 2026), Gosalia Concrete Constructors, $1,010,392. BCC award date not yet confirmed; watch BCC agendas.",
+   "reason": "Dec. 11 release confirms the award beyond the Aug. 26 recommendation: Gosalia and the County executed SR 2861 for $1,010,392. The County Administrator signed Dec. 4, 2026 under delegated authority; this is not a Board vote date or a notice to proceed.",
    "request": "Public records request: bid tabulation and recommendation of award for CIP 95704 and the planned BCC agenda date. Include the bid tabulation and award for IFB 262861MN.",
    "custodian": "Public Works records custodian (Transportation)",
    "status": "resolved",
@@ -2924,11 +3113,11 @@
    ],
    "owner": "Public Works: Transportation & Traffic",
    "claim": "Siesta Beach transit amenities (CIP 74502-9) true cost and funding",
-   "reason": "Fact sheet shows $26,346 construction and $93,910 design; earlier reporting cited $450K FDOT LAP-funded construction",
+   "reason": "The County fact sheet gives contract figures but not the complete two-stop budget or funding split. No matching transit contract, budget or LAP agreement was found in the completed Dec. 11 release. Stantec's work assignment concerns the Grand Canal bridge (R02).",
    "request": "Public records request: CIP 74502-9 budget, contract(s) and FDOT LAP agreement for both stops.",
    "custodian": "Public Works records custodian (Transportation)",
-   "status": "requested",
-   "county_request": "PRR-2026-10878"
+   "status": "open",
+   "county_request": "PRR-2026-10878 (County completed; no substantive item response verified)"
   },
   {
    "id": "GR-N04",
@@ -2938,7 +3127,7 @@
    ],
    "owner": "Public Works: Transportation & Traffic",
    "claim": "Village paver contracts: awards, amounts and funding (PID vs. County)",
-   "reason": "Partly answered Dec. 4, 2026 (PRR-2026-10878): 2026-QQ-872 awarded Nov. 9 to Superior Builders Group, $28,250. Still sought: funding account (PID vs. County) and any RFQ 272922AMS task orders for the Village.",
+   "reason": "PRR-2026-10878 confirms the Nov. 9 expedited award and Nov. 18 PO271002 to Superior Builders for $28,250. The order names the PID location but gives no funding account. No award or Village task order for the separate RFQ 272922AMS was verified.",
    "request": "Public records request: award notices, purchase orders and funding source for 2026-QQ-872 and RFQ 272922AMS work in the Village.",
    "custodian": "Public Works records custodian (Transportation)",
    "status": "partial",
@@ -2992,10 +3181,10 @@
    ],
    "owner": "Public Utilities",
    "claim": "Legacy SK wastewater plant demolition completion and 2-MG tank status",
-   "reason": "Demolition around 2020 is shown in the spill log; completion record not found",
-   "request": "Public records request: final completion and acceptance record for the Siesta Key plant demolition contract.",
+   "reason": "Dec. 10 release confirms final demolition acceptance Dec. 16, 2020. The tank was a bid alternate; Capital Projects reported no documentation of its status. Physical status remains unverified.",
+   "request": "Public records request: any existing record of the 2-MG tank alternate award or its physical status, such as a change order, as-built drawing or asset record.",
    "custodian": "Public Utilities records custodian",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10881"
   },
   {
@@ -3018,11 +3207,11 @@
    ],
    "owner": "Office of Financial Management",
    "claim": "Boatyard purchase: costs spent before termination",
-   "reason": "Deposits, due diligence and borrowing costs not published",
+   "reason": "Deposits, due diligence and borrowing costs remain unverified. The County portal shows Completed, but no item-specific disposition or records were verified.",
    "request": "Public records request: expenditures and escrow for the 1500 Stickney Point Rd. purchase through termination.",
    "custodian": "Office of Financial Management records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10884"
+   "status": "open",
+   "county_request": "PRR-2026-10884 (County completed; no item disposition verified)"
   },
   {
    "id": "GR-N11",
@@ -3059,11 +3248,11 @@
    ],
    "owner": "Office of Financial Management",
    "claim": "Amendment 3: which SK services and capital items are at risk",
-   "reason": "Countywide figures only; reported Dec. 15 list has no SK item; smaller SK items not addressed",
+   "reason": "Countywide figures only; the reported Dec. 15 list has no Siesta Key item. The County portal shows Completed, but no item-specific disposition or records were verified.",
    "request": "Public records request: OFM analysis of Amendment 3 impacts by program, including Siesta Key trolley, beach operations and Village capital.",
    "custodian": "Office of Financial Management records custodian",
-   "status": "requested",
-   "county_request": "PRR-2026-10884"
+   "status": "open",
+   "county_request": "PRR-2026-10884 (County completed; no item disposition verified)"
   },
   {
    "id": "GR-N14",
@@ -3115,10 +3304,10 @@
    ],
    "owner": "Public Works: Stormwater",
    "claim": "WA 250577: funding account and deliverable schedule",
-   "reason": "Funding source and milestone dates not in the public coverage",
-   "request": "Public records request: WA 250577 under Contract 2022-150, its funding account and deliverable schedule.",
+   "reason": "Dec. 11 release: signed WA 250577 sets a $446,855 ceiling and schedules 50 weeks from execution. The funding account, purchase order and any later amendments were not supplied.",
+   "request": "Public records request: funding account, purchase order and any later WA 250577 amendments or revised schedules.",
    "custodian": "Public Works records custodian (Stormwater)",
-   "status": "requested",
+   "status": "partial",
    "county_request": "PRR-2026-10880"
   },
   {
@@ -3183,11 +3372,11 @@
    ],
    "owner": "Public Works: Transportation & Traffic",
    "claim": "Old Stickney Point Road streetlights: boundary and cost",
-   "reason": "Lighting District boundary, FPL assets and cost not published",
+   "reason": "The district maps and FPL's 2018 inventory establish a boundary and historical fixtures. No current corridor inventory or estimate for additional lights was identified. The 296-fixture LED pricing is districtwide, not a quote for Old Stickney Point Road.",
    "request": "Public records request: Siesta Key Lighting District boundary map, the FPL streetlight inventory on Old Stickney Point Road and any cost estimate for added streetlights.",
    "custodian": "Public Works records custodian (Transportation)",
-   "status": "requested",
-   "county_request": "PRR-2026-10878"
+   "status": "partial",
+   "county_request": "PRR-2026-10878 (County completed Dec. 11, 2026)"
   },
   {
    "id": "GR-N23",
@@ -3196,7 +3385,7 @@
    ],
    "owner": "Public Works: Transportation & Traffic",
    "claim": "Village custodial services: successor award, amount and funding account",
-   "reason": "Partly answered Dec. 4, 2026 (PRR-2026-10878): current contract SR 2310-02, $9,700/month, expires Jan. 4, 2027. Still sought: award of the Oct. 2026 successor solicitation and the funding account.",
+   "reason": "PRR-2026-10878 documents the High Sources base contract and Boro's separate $25,034.69 interim order under SR 2277. Neither is the permanent successor award. Dec. 15 Item 28 proposes TFR/Jan-Pro; a Board outcome, executed successor, dollar amount and funding account are not established.",
    "request": "Public records request: award, contract amount and funding account for the Siesta Key Village general custodial services solicitation.",
    "custodian": "Public Works records custodian (Transportation) / Procurement",
    "status": "partial",
@@ -3204,6 +3393,36 @@
   }
  ],
  "changes": [
+  {
+   "id": "CL-031",
+   "date": "2026-12-11",
+   "change": "Released v1.7.2 with the Dec. 10\u201311 responses, updated summary and final edition labels. Widened the Gap Register's linked project column for readability. The public Change Log now omits withheld row identifiers from its historical row references.",
+   "rows": "Cover; Dashboard; Change Log; public edition"
+  },
+  {
+   "id": "CL-030",
+   "date": "2026-12-11",
+   "change": "Recorded the Dec. 11 afternoon completion of the Public Works request (PRR-2026-10878). The release includes the bridge design assignment and construction contract, paver purchase order, lighting district records and interim custodial order. None establishes a Board decision on the proposed Dec. 15 successor contract.",
+   "rows": "R02, R03, R24, R46, N-20, N-25, N-27; GR-N02, GR-N03, GR-N04, GR-N22, GR-N23; What's Happening; Dashboard; Records Requests; Sources"
+  },
+  {
+   "id": "CL-029",
+   "date": "2026-12-11",
+   "change": "Recorded Finance's response (PRR-2026-10884). Staff were drafting the Ian and 2024 storm recovery amendments. For Village district revenue, Finance pointed to the FY27 Adopted Budget, Appendix, Summary of Funds. The portal marked the request complete.",
+   "rows": "R22, R34, R48, N-03, N-13, N-14, N-15; M-06 response context; GR-A34, GR-22, GR-N10, GR-N13; summary, Dashboard and Records Requests"
+  },
+  {
+   "id": "CL-028",
+   "date": "2026-12-11",
+   "change": "Recorded Utilities' demolition closeout (PRR-2026-10881). Final acceptance was dated Dec. 16, 2020. The conformed bid documents treat the 2-million-gallon tank as an alternate, not part of the base bid.",
+   "rows": "R15; GR-N08"
+  },
+  {
+   "id": "CL-027",
+   "date": "2026-12-11",
+   "change": "Recorded Stormwater's rolling releases (PRR-2026-10880). The executed WSP assignment sets a $446,855 ceiling and schedules 50 weeks from execution. The sweeping contract documents scheduled route frequencies and unit prices. The later cost inquiry does not document an executed change.",
+   "rows": "R09, N-02, R13, N-08; GR-N17, GR-13, GR-A03"
+  },
   {
    "id": "CL-026",
    "date": "2026-12-10",
@@ -3280,7 +3499,7 @@
    "id": "CL-014",
    "date": "2026-12-04",
    "change": "Legal-review pass",
-   "rows": "Cover, N-10, N-23, R49, M-02, M-14, M-15, M-17, GR-A04, Dashboard"
+   "rows": "Cover, N-23, R49, M-02, M-14, M-15, M-17, GR-A04, Dashboard"
   },
   {
    "id": "CL-013",
@@ -3442,7 +3661,7 @@
    "rows": "R34, N-03, N-04",
    "bcc_status": "Sent",
    "sent": "Chair's Status Report No. 1 (dated 8/25/2026), items SK2026-002 and SK2026-003. Emailed to the BCC by the staff liaison on 8/26/2026 (County records release PRR-2026-10883).",
-   "response": "BCC approved the WSP study (WA 250577) on 8/25/2026, the day before the letter was emailed (N-02). BCC redirected the $16.7M residuals to River Road on 8/26/2026 (N-04). On 11/18/2026 it created direct-select authority and steered the $7.49M Ian balance to stormwater land (R34). No Siesta award.",
+   "response": "BCC approved the WSP study Aug. 25, before the Aug. 26 letter (N-02), and redirected $16.7M to River Road Aug. 26 (N-04). On Nov. 18 the BCC directed staff to prepare direct-select amendments. Finance reported drafting was under way Dec. 10 (R34). No HUD approval or Siesta award is established.",
    "minutes": "Approved minutes",
    "url": null
   },
