@@ -4,8 +4,8 @@
   "pending_coverage": 15
  },
  "meta": {
-  "version": "v1.7.2",
-  "as_of_long": "December 11, 2026",
+  "version": "v1.8",
+  "as_of_long": "December 18, 2026",
   "cover_purpose": "This ledger exists to answer that question in one place, for anyone who wants to know. It is a single-source public record of Siesta Key projects: what is being built, what is approved and coming next, what is planned, the decisions to watch, and what is still unanswered, with each project's owner, amount, status and funding path. Each row carries an evidence grade. Read its citations where available; a row without a citation is not evidence that a claim has been verified. Start with the What's Happening tab.",
   "cover_custody": "An independent public record compiled and maintained by Rick Munroe as a private citizen. It is not owned by, and does not speak for, Sarasota County, the Siesta Key Beautification Task Force or any other organization; any of them may cite it. In December 2026 Sarasota County staff declined to collaborate on or use the ledger, citing the Amendment 3 outcome among the reasons. The ledger distinguishes documented claims from proposals and claims awaiting support.",
   "cover_principle": "Record what the public record shows, grade it and identify what would answer each open question. Requests for existing County records use Chapter 119, Florida Statutes; not every question has a pending request.",
@@ -13,8 +13,8 @@
   "cover_use": "The maintainer is a member of the Siesta Key Beautification Task Force. This ledger is a one-way public reference compiled from public records; it is not a Task Force work product and is not offered for Task Force action. Members of the public may send corrections with a source. Task Force members should raise corrections or comments at a noticed Task Force meeting rather than by writing to the maintainer or to other members (s. 286.011, F.S.). The ledger and its Change Log are kept as public records.",
   "disclaimer": "Not a Sarasota County or Task Force document. Compiled from public sources and not certified by County staff. Members of the public may send corrections, with a source, to rickmunroePRR@gmail.com.",
   "top_story": {
-   "date": "Dec. 11, 2026",
-   "text": "New County records document the Midnight Pass pedestrian bridge contract and separate Village orders for paver repairs ($28,250) and interim custodial work ($25,034.69). The interim order is not the successor custodial award on the Dec. 15 consent agenda. The Dec. 16 master plan item asks the Board for funding direction; no Board outcome is recorded for either agenda item."
+   "date": "Dec. 18, 2026",
+   "text": "The County Commission directed staff to return with funding options for the Siesta Key Community Master Plan. The Dec. 16 action does not select a funding source or approve the $459,000 draft agreement. FDOT now expects North Bridge rehabilitation to finish in early 2027."
   },
   "grades": [
    [
@@ -96,7 +96,7 @@
    "Under way now: the Siesta Drive (SR 758) North Bridge rehabilitation and the FDOT bridge-control upgrades, the first Siesta Beach trolley shelter, the BREEZE trolley route pilot, and Midnight Pass monitoring.",
    "Approved and coming next: the Midnight Pass Road pedestrian bridge replacement (construction planned May-Dec. 2027), the island drainage feasibility study, two sewer projects added to the CIP on Nov. 4, Village paver repairs and custodial services, and the Nora Patterson boardwalk repair.",
    "Planned or proposed: the Siesta Key Community Master Plan (draft Kimley-Horn agreement, up to $459,000), South Siesta beach nourishment (no date), and Task Force recommendations on trolley pullouts, Old Stickney Point Road streetlights and a privately funded Village pilot.",
-   "Decisions to watch: the BCC's Dec. 11 policy retreat, the reported Dec. 15 capital review and proposed Village custodial contract (Item 28), the Dec. 16 discussion on how to fund the master plan consultant (Item 6), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. Amendment 3 takes effect Jan. 1, 2027.",
+   "Decisions to watch: the outcome of the BCC's Dec. 11 policy retreat (carryover Dec. 18), where the packet shows the 2026 Siesta Key objective 100% complete and no Siesta Key item on the draft 2027 policy list; the reported Dec. 15 capital review and proposed Village custodial contract (Item 28), the funding options requested by the BCC on Dec. 16 (Item 5), HUD approval of the Resilient SRQ direct-select change, and the Surtax IV project-list review. A Barrier Island Workshop is on the calendar for Feb. 12, 2027. Amendment 3 takes effect Jan. 1, 2027.",
    "Not yet answered: 44 of 50 questions remain unresolved; 15 of those have an item pending in an active County records request. Counts include responses reviewed through Dec. 11. Finance closed its request without an item-specific answer on Stickney Point purchase costs or Amendment 3 program impacts. Those questions remain open."
   ],
   "sections": [
@@ -106,7 +106,7 @@
      [
       "R44",
       "FDOT is rehabilitating the Siesta Drive (SR 758) North Bridge.",
-      "Completion expected late 2026",
+      "Completion expected early 2027",
       "$4.3M (FDOT)"
      ],
      [
@@ -235,8 +235,8 @@
     "items": [
      [
       "R25",
-      "Siesta Key Community Master Plan. A draft Kimley-Horn agreement sets the scope, a fee of up to $459,000 and a schedule of about 10 months; it is not yet approved, and staff report no funding source identified.",
-      "BCC discussion of the funding source Dec. 16, 2026 (Item 6)",
+      "Siesta Key Community Master Plan. The draft Kimley-Horn agreement allows about 10 months. Funding and contract approval remain unconfirmed.",
+      "Dec. 16 direction; return date not stated",
       "$459,000 not to exceed (draft)"
      ],
      [
@@ -292,6 +292,12 @@
       "The Beautification Alliance (RVi-Atwell) study, adopted as the Task Force's foundation study.",
       "Adopted by the Task Force July 17, 2026",
       "Privately funded"
+     ],
+     [
+      "N-30",
+      "Breeze Transit plans a systemwide service optimization analysis. It does not name the Siesta Key trolley.",
+      "Target June 30, 2027",
+      "Not published"
      ]
     ]
    },
@@ -300,8 +306,8 @@
     "items": [
      [
       "N-12",
-      "Siesta Key beautification, funding and maintenance is one of four BCC policy-agenda items for 2026.",
-      "Policy agenda reset at the Dec. 11, 2026 retreat",
+      "The 2026 Siesta Key beautification, funding and maintenance objective is shown 100% complete in the Dec. 11 retreat packet. The draft list of new 2027 Board policy agenda items names no Siesta Key item.",
+      "Retreat Dec. 11; carryover Dec. 18, 2026; no Board action recorded",
       "n/a"
      ],
      [
@@ -312,8 +318,8 @@
      ],
      [
       "R25",
-      "BCC policy direction on how to pay for the Siesta Key Community Master Plan consultant (Kimley-Horn draft agreement, up to $459,000). Staff report that Tourist Development Tax funds do not appear eligible.",
-      "Dec. 16, 2026 (discussion item)",
+      "The BCC directed staff to return with funding options for the master plan consultant. Item 5 did not select a source or approve the agreement.",
+      "Dec. 16 direction; return date not stated",
       "$459,000 not to exceed (draft)"
      ],
      [
@@ -332,6 +338,12 @@
       "N-18",
       "County Attorney review of the Surtax IV project list, with possible reprioritization.",
       "Directed Aug. 21, 2026; no revised list published",
+      "n/a"
+     ],
+     [
+      "N-29",
+      "The Board's calendar lists a Barrier Island Workshop. No agenda is posted.",
+      "Feb. 12, 2027",
       "n/a"
      ]
     ]
@@ -481,7 +493,7 @@
    "funding_window": "path-open",
    "instrument": "COUNTY-CIP",
    "as_of": "2026-12-11",
-   "notes": "The County names Kimley-Horn (design) and Mailloux & Sons (construction) and credits the one-cent sales tax without giving a funding split. Earlier $450K/$596K stop figures are unverified. The Dec. 11 release contains no matching two-stop budget, contracts or FDOT LAP agreement. Stantec's agreement is for the Grand Canal bridge (R02), not the shelters. See GR-N03.",
+   "notes": "The County names Kimley-Horn (design) and Mailloux & Sons (construction) and credits the one-cent sales tax without giving a funding split. Earlier $450K/$596K stop figures are unverified. The Dec. 11 release contains no matching two-stop budget, contracts or FDOT LAP agreement. Stantec's agreement is for the Grand Canal bridge (R02), not the shelters. See GR-N03. Dec. 11, 2026 retreat packet (p. 53): the 2026 bus stop improvement action is shown 95% complete (target Nov. 30, 2026); Siesta Key main beach stop improvements are 'in progress' and the contractor is 'still working on quotes for upcoming improvements.' The packet does not say which stop the quotes cover.",
    "atwell": "core",
    "sources": [
     {
@@ -490,6 +502,13 @@
      "url": "https://www.scgov.net/home/showpublisheddocument/78444/639317216161100000",
      "date": "2026-12-01",
      "type": "Sarasota County (scgov.net)"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -914,8 +933,8 @@
    "phasing": "mid",
    "funding_window": "path-open",
    "instrument": "FDEP",
-   "as_of": "2026-12-04",
-   "notes": "FDEP 2024 Hurricanes Recovery Plan; ~110,000 cy est. loss. North of R-64: no Cat G path.",
+   "as_of": "2026-12-11",
+   "notes": "FDEP 2024 Hurricanes Recovery Plan; ~110,000 cy est. loss. North of R-64: no Cat G path. Dec. 11, 2026 retreat packet: coastal engineering services contracts for the South Siesta and Manasota Key beach restoration projects were still being negotiated (p. 231). No construction date is stated.",
    "atwell": "core",
    "sources": [
     {
@@ -931,6 +950,13 @@
      "url": "https://floridadep.gov/sites/default/files/2024%20Hurricanes%20Debby_Helene_Milton_Recovery%20Plan_Final_0_0.pdf",
      "date": "2024",
      "type": "FDEP"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -945,8 +971,8 @@
    "phasing": "long",
    "funding_window": "funded",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "Recurring post-2024-storm reopening. Funds include implementation of an Emergency Response Plan if imminent natural closure is anticipated. URL upgraded 2026-08-24: specific $500K WCIND article now cited.",
+   "as_of": "2026-12-11",
+   "notes": "Recurring post-2024-storm reopening. Funds include implementation of an Emergency Response Plan if imminent natural closure is anticipated. URL upgraded 2026-08-24: specific $500K WCIND article now cited. Draft 2027 Strategic Plan new action (Dec. 11, 2026 retreat packet, p. 101): Transportation to evaluate alternative methods to survey the depth of the Midnight Pass inlet throat and report to the Director, target March 31, 2027. No Amendment 3 indicator.",
    "atwell": "core",
    "sources": [
     {
@@ -969,6 +995,13 @@
      "url": "https://siestasand.us/sarasota-county-approves-annual-funding-for-midnight-pass-surveys/",
      "date": "2026-08-24",
      "type": "Siesta Sand"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -983,8 +1016,8 @@
    "phasing": "mid",
    "funding_window": "path-open",
    "instrument": "TBD",
-   "as_of": "2026-12-08",
-   "notes": "Distinct from monitoring line above. No scope, cost estimate or purchase order for permitting as of Dec. 8, 2026 (County response); funding expected from WCIND Grant S-519C. Details in N-21",
+   "as_of": "2026-12-11",
+   "notes": "Distinct from monitoring line above. No scope, cost estimate or purchase order for permitting as of Dec. 8, 2026 (County response); funding expected from WCIND Grant S-519C. Details in N-21 Draft 2027 Strategic Plan action 'Keep Midnight Pass Open' (Dec. 11, 2026 retreat packet, p. 109): initiate state and federal permitting to maintain the current inlet dimensions, target Sept. 30, 2027. Marked potentially affected by Amendment 3 (indicator key, p. 97).",
    "atwell": "core",
    "sources": [
     {
@@ -1007,6 +1040,13 @@
      "url": null,
      "date": "2026-12-08",
      "type": "Public record: County records request response, PRR-2026-10883 (Dec. 8, 2026)"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -1109,12 +1149,12 @@
    "project": "Siesta Key Community Master Plan (Solicitation 262865CG)",
    "amount": "$459,000 not to exceed (draft agreement: $420,000 lump sum for Tasks 1-6 + $39,000 expenses)",
    "grade": "UPGRADED",
-   "status": "Draft Kimley-Horn agreement (SR 2865, unsigned) goes to the BCC on Dec. 16, 2026 for policy direction on the funding source. Staff memo: no funding source identified; after County Attorney review, the consulting services do not appear eligible for Tourist Development Tax funds. Not yet executed",
+   "status": "On Dec. 16, 2026, the BCC directed staff to return with funding options (action agenda, Item 5). No source was selected. Approval and execution of the draft Kimley-Horn agreement remain unconfirmed. Staff found the consulting work unlikely to qualify for Tourist Development Tax funding.",
    "phasing": "mid",
    "funding_window": "path-time-sensitive",
    "instrument": "TBD",
-   "as_of": "2026-12-07",
-   "notes": "Procurement (County release, Dec. 7, 2026): RFP 262865CG advertised April 22, 2026; 4,460 vendors notified, 189 downloads, six proposals. Proposed compensation: Able City East $144,732; LandDesign $144,000; The Corradino Group $285,000; Stantec $307,500; Kimley-Horn $459,000; Marq Neasman none listed. Shortlist scores June 30, 2026: Kimley-Horn 88.8, Stantec 81.2. All five evaluators ranked Kimley-Horn first after interviews (Aug. 11); Notice of Recommended Award signed Aug. 12, 2026. Compensation was 20% of the score. The draft's $459,000 not-to-exceed equals Kimley-Horn's proposed compensation. Staff memo: projects recommended by the plan would be checked for TDT eligibility one by one. Kimley-Horn insurance certificate dated Oct. 16, 2026. Draft fee schedule (Exhibit C): Task 1 situation assessment $23,000; Task 2 engagement phase 1 $120,000; Task 3 engagement phase 2 $61,000; Task 4 draft plan $94,000; Task 5 engagement phase 3 and final plan $101,000; Task 6 project management $21,000; expenses $39,000 (subconsultants $30,000 NTE + workshop materials/software/travel $9,000 NTE). The expense detail also lists workshop venue rental at $4,000 NTE, which is not included in the $459,000 total; the draft does not reconcile the two. Task 7 implementation is 'to be determined' and may be added without a new RFP. Schedule (Exhibit B): about 300+ calendar days from notice to proceed (60/50/40/70/80 days by task); up to 10 monthly progress reports. Task Force touchpoints in the draft: up to two meetings in engagement series 1, one presentation in series 2, one in series 3. The 2026 RVi-Atwell Beautification Study is listed among the prior studies to review (Task 1.A.f). Two BCC presentations plus a BCC workshop and final adoption presentation are scoped. Pay is contingent on BCC appropriation; no work before a purchase order.",
+   "as_of": "2026-12-16",
+   "notes": "Procurement (County release, Dec. 7, 2026): RFP 262865CG advertised April 22, 2026; 4,460 vendors notified, 189 downloads, six proposals. Proposed compensation: Able City East $144,732; LandDesign $144,000; The Corradino Group $285,000; Stantec $307,500; Kimley-Horn $459,000; Marq Neasman none listed. Shortlist scores June 30, 2026: Kimley-Horn 88.8, Stantec 81.2. All five evaluators ranked Kimley-Horn first after interviews (Aug. 11); Notice of Recommended Award signed Aug. 12, 2026. Compensation was 20% of the score. The draft's $459,000 not-to-exceed equals Kimley-Horn's proposed compensation. Staff memo: projects recommended by the plan would be checked for TDT eligibility one by one. Kimley-Horn insurance certificate dated Oct. 16, 2026. Draft fee schedule (Exhibit C): Task 1 situation assessment $23,000; Task 2 engagement phase 1 $120,000; Task 3 engagement phase 2 $61,000; Task 4 draft plan $94,000; Task 5 engagement phase 3 and final plan $101,000; Task 6 project management $21,000; expenses $39,000 (subconsultants $30,000 NTE + workshop materials/software/travel $9,000 NTE). The expense detail also lists workshop venue rental at $4,000 NTE, which is not included in the $459,000 total; the draft does not reconcile the two. Task 7 implementation is 'to be determined' and may be added without a new RFP. Schedule (Exhibit B): about 300+ calendar days from notice to proceed (60/50/40/70/80 days by task); up to 10 monthly progress reports. Task Force touchpoints in the draft: up to two meetings in engagement series 1, one presentation in series 2, one in series 3. The 2026 RVi-Atwell Beautification Study is listed among the prior studies to review (Task 1.A.f). Two BCC presentations plus a BCC workshop and final adoption presentation are scoped. Pay is contingent on BCC appropriation; no work before a purchase order. Draft 2027 Strategic Plan action (Dec. 11, 2026 retreat packet, p. 111): complete the initial public engagement effort and report to the Board for policy direction on short- and long-term priorities, target June 30, 2027. Marked potentially affected by Amendment 3: budget, scope, timing or implementation may require adjustment (indicator key, p. 97).",
    "atwell": "core",
    "sources": [
     {
@@ -1165,6 +1205,20 @@
      "url": "https://sarasotanewsleader.com/evaluation-of-bids-for-consulting-on-creation-of-new-siesta-key-community-master-plan-set-for-june-30/",
      "date": "2026-08-24",
      "type": "Sarasota News Leader"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
+    },
+    {
+     "sid": "S-101",
+     "label": "Dec. 16 BCC action agenda, Item 5: return with funding options for the Siesta Key Community Master Plan",
+     "url": "https://sarasotacounty.granicus.com/GeneratedAgendaViewer.php?view_id=52&clip_id=7050",
+     "date": "2026-12-16",
+     "type": "County action agenda"
     }
    ]
   },
@@ -1571,10 +1625,18 @@
    "phasing": "mid",
    "funding_window": "no-path",
    "instrument": "TDT",
-   "as_of": "2026-08-12",
-   "notes": "\u00a7114-64(f)(4) defines maintenance to include walkovers and maintenance buildings; Task Force motions: M-12.",
+   "as_of": "2026-12-11",
+   "notes": "\u00a7114-64(f)(4) defines maintenance to include walkovers and maintenance buildings; Task Force motions: M-12. Draft 2027 Strategic Plan action 'Hurricane Recovery Projects' (Dec. 11, 2026 retreat packet, p. 107): advance 2024 hurricane recovery projects at coastal parks and move projects at Siesta Beach, among others, to construction, target July 31, 2027. No Amendment 3 indicator. The packet does not list the Siesta Beach scope or cost.",
    "atwell": "supporting",
-   "sources": []
+   "sources": [
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
+    }
+   ]
   },
   {
    "id": "R44",
@@ -1583,12 +1645,12 @@
    "project": "SR 758 Sarasota Bay Bridge (North Bridge #170061) \u2014 FDOT rehabilitation",
    "amount": "$4.3M (FDOT 451280-1)",
    "grade": "GOOD-VERIFIED",
-   "status": "Rehabilitation under construction; completion expected late 2026",
+   "status": "North Bridge rehabilitation remains under construction. FDOT expects completion in early 2027.",
    "phasing": "long",
    "funding_window": "funded",
    "instrument": "FDOT",
-   "as_of": "2026-12-04",
-   "notes": "Added per audit 8/24/2026. Normal bridge rehabilitation on CR 758 / Siesta Drive to minimize effects of aggressive marine environment. FDOT owner; county is affected agency for detour and coordination.",
+   "as_of": "2026-12-18",
+   "notes": "Added per audit 8/24/2026. Normal bridge rehabilitation on CR 758 / Siesta Drive to minimize effects of aggressive marine environment. FDOT owner; county is affected agency for detour and coordination. FDOT RoadWatch lists mechanical and electrical work through Jan. 31, 2027, except holidays. This is a work window, not a completion deadline. The earlier late-2026 estimate is superseded.",
    "atwell": "core",
    "sources": [
     {
@@ -1604,6 +1666,13 @@
      "url": "https://www.swflroads.com/roadwatch/fdot-district-one-roadwatch.pdf",
      "date": "2026-08-24",
      "type": "FDOT District 1 Roadwatch"
+    },
+    {
+     "sid": "S-102",
+     "label": "FDOT Sarasota County RoadWatch, 451280-1, North Bridge No. 170061: early 2027 completion estimate (accessed Dec. 18)",
+     "url": "https://www.swflroads.com/roadwatch/County/Sarasota",
+     "date": "2026-12-18",
+     "type": "State agency construction bulletin"
     }
    ]
   },
@@ -2122,8 +2191,8 @@
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "TDT",
-   "as_of": "2026-12-04",
-   "notes": "Feeds Sep 25 SKBTF technical workshop on trolley shelters/pullouts with Jane Grogg (Mason Tush portfolio).",
+   "as_of": "2026-12-11",
+   "notes": "Feeds Sep 25 SKBTF technical workshop on trolley shelters/pullouts with Jane Grogg (Mason Tush portfolio). The draft 2027 Strategic Plan includes an updated Breeze Transit optimization analysis of fixed-route, microtransit and paratransit service, target June 30, 2027 (Dec. 11, 2026 retreat packet, p. 113); it does not name Route 77 or Siesta Key. See N-30.",
    "atwell": "supporting",
    "sources": [
     {
@@ -2139,6 +2208,13 @@
      "url": null,
      "date": "2026-08-26",
      "type": "BOCC agenda"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -2149,14 +2225,21 @@
    "project": "SK Beautification named a BOCC Board Policy Agenda 2026 item (1 of 4)",
    "amount": "\u2014",
    "grade": "GOOD-VERIFIED",
-   "status": "Adopted; Board policy agenda reset at Dec. 11, 2026 retreat",
+   "status": "2026 objective shown 100% complete in the Dec. 11, 2026 retreat packet; draft 2027 policy agenda list names no Siesta Key item",
    "phasing": "near",
    "funding_window": "funded",
    "instrument": "COUNTY-CIP",
-   "as_of": "2026-12-04",
-   "notes": "Siesta Key Beautification, Funding and Maintenance is one of four BOCC Board Policy Agenda 2026 items (with Budget 2028, County Roads and Legacy Regional Stormwater). The Budget 2028 item asks which capital projects could be paused.",
+   "as_of": "2026-12-11",
+   "notes": "Siesta Key Beautification, Funding and Maintenance is one of four BOCC Board Policy Agenda 2026 items (with Budget 2028, County Roads and Legacy Regional Stormwater). The Budget 2028 item asks which capital projects could be paused. Dec. 11, 2026 retreat packet: the 2026 objective is shown 100% complete against a Nov. 30, 2026 target date; the update cites the Feb. 11, 2026 workshop, Resolution 2026-103, Task Force appointments and the master plan solicitation, and says continued work should be tracked through future action items (p. 43). The draft list of new potential 2027 Board policy agenda items has 16 entries, none naming Siesta Key (p. 119). The Board's action at the retreat is not yet recorded; a carryover session is scheduled for Dec. 18, 2026.",
    "atwell": "core",
    "sources": [
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
+    },
     {
      "sid": "S-062",
      "label": "Sarasota County Commission: 2026 Board Policy Agenda",
@@ -2336,8 +2419,8 @@
    "phasing": "mid",
    "funding_window": "path-time-sensitive",
    "instrument": "FEDERAL",
-   "as_of": "2026-12-04",
-   "notes": "Shown in the Sept. 25 Public Utilities briefing to the Task Force",
+   "as_of": "2026-12-11",
+   "notes": "Shown in the Sept. 25 Public Utilities briefing to the Task Force Dec. 11, 2026 retreat packet (p. 50): Government Relations lists 'Siesta Key Avenida Del Norte Force Main: $2.1 million' among the 2026 federal community funding requests submitted to Rep. Steube's office. Enactment is still not confirmed.",
    "atwell": "supporting",
    "sources": [
     {
@@ -2353,6 +2436,13 @@
      "url": "https://siestasand.us/siesta-key-task-force-tackles-transit-utilities-and-aging-village-infrastructure/",
      "date": "2026-11-01",
      "type": "News coverage"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -2481,8 +2571,8 @@
    "phasing": "mid",
    "funding_window": "path-open",
    "instrument": "WCIND",
-   "as_of": "2026-12-08",
-   "notes": "Successor to R20 monitoring; decision record for R21. County, Dec. 8, 2026: Environmental Protection has no fully developed scope of work, so no cost estimate, task order or purchase order exists; funding is expected from West Coast Inland Navigation District (WCIND) Grant S-519C (Org Code 54626136, Obj Code 337700, Fund 121).",
+   "as_of": "2026-12-11",
+   "notes": "Successor to R20 monitoring; decision record for R21. County, Dec. 8, 2026: Environmental Protection has no fully developed scope of work, so no cost estimate, task order or purchase order exists; funding is expected from West Coast Inland Navigation District (WCIND) Grant S-519C (Org Code 54626136, Obj Code 337700, Fund 121). Dec. 11, 2026 retreat packet: the draft 2027 Strategic Plan lists the permitting action with a Sept. 30, 2027 target and an Amendment 3 caution indicator (p. 109); a separate new action calls for a report on alternative inlet survey methods by March 31, 2027 (p. 101). See R21 and R20.",
    "atwell": "supporting",
    "sources": [
     {
@@ -2505,6 +2595,13 @@
      "url": null,
      "date": "2026-12-08",
      "type": "Public record: County records request response, PRR-2026-10883 (Dec. 8, 2026)"
+    },
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   },
@@ -2722,6 +2819,54 @@
      "url": "https://www.scgov.net/home/showpublisheddocument/78315/639305121064070000",
      "date": "2026-10-16",
      "type": "Sarasota County (Task Force minutes)"
+    }
+   ]
+  },
+  {
+   "id": "N-29",
+   "silo": "F",
+   "owner": "Board of County Commissioners",
+   "project": "Barrier Island Workshop (BCC), Feb. 12, 2027",
+   "amount": "Not applicable",
+   "grade": "GOOD-VERIFIED",
+   "status": "On the February 2027 Board meeting schedule in the Dec. 11, 2026 retreat packet",
+   "phasing": "near",
+   "funding_window": "no-path",
+   "instrument": "TBD",
+   "as_of": "2026-12-11",
+   "notes": "Listed as 'Barrier Island Workshop' at the County Administration Center on Friday, Feb. 12, 2027 (Dec. 11, 2026 retreat packet, p. 8). No agenda or topics are posted. The 2026 Siesta Key objective cited a Feb. 11, 2026 Board workshop (N-12).",
+   "atwell": "supporting",
+   "sources": [
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
+    }
+   ]
+  },
+  {
+   "id": "N-30",
+   "silo": "A",
+   "owner": "Tourist Development Council / BREEZE Transit",
+   "project": "Breeze Transit updated optimization analysis (systemwide)",
+   "amount": "Not published",
+   "grade": "EXISTENCE-CITE",
+   "status": "Proposed 2027 Strategic Plan action; target June 30, 2027",
+   "phasing": "near",
+   "funding_window": "path-open",
+   "instrument": "TBD",
+   "as_of": "2026-12-11",
+   "notes": "Draft 2027 Strategic Plan action (Dec. 11, 2026 retreat packet, p. 113): a comprehensive assessment of Breeze Transit's fixed-route, microtransit and paratransit services to identify efficiencies. No Amendment 3 indicator. It does not name Route 77, the Siesta Key trolley or the route pilot (N-11); any effect on Siesta Key service is not established.",
+   "atwell": "supporting",
+   "sources": [
+    {
+     "sid": "S-100",
+     "label": "BCC strategic planning retreat agenda packet, Dec. 11, 2026 (2026 Strategic Plan updates; draft 2027 Strategic Plan)",
+     "url": "https://egenda.scgov.net/OnBaseAgendaOnline/Documents/DownloadFileBytes/?meetingid=1981&documentType=5&isAttachment=True",
+     "date": "2026-12-11",
+     "type": "BCC agenda packet (eGenda)"
     }
    ]
   }
@@ -3087,7 +3232,7 @@
    ],
    "owner": "Planning & Development Services",
    "claim": "Kimley-Horn master plan contract: funding source, approval and execution",
-   "reason": "Partly answered Dec. 5 and Dec. 7, 2026: the County released the draft agreement (SR 2865: scope, $459,000 not-to-exceed fee, schedule), the Dec. 16 staff memo (no funding source identified; TDT does not appear eligible) and the award record. Still open: the funding source (BCC discussion Dec. 16, 2026), BCC approval, the executed contract and the purchase order.",
+   "reason": "Partly answered Dec. 5 and Dec. 7, 2026: the County released the draft agreement (SR 2865: scope, $459,000 not-to-exceed fee, schedule), the Dec. 16 staff memo (no funding source identified; TDT does not appear eligible) and the award record. On Dec. 16 the BCC requested funding options (S-101). Still open: funding source, approval, executed agreement and purchase order.",
    "request": "Public records request: draft or negotiated Kimley-Horn contract, scope and fee for Solicitation 262865CG, and the planned BCC agenda date.",
    "custodian": "Planning & Development Services records custodian",
    "status": "partial",
@@ -3393,6 +3538,36 @@
   }
  ],
  "changes": [
+  {
+   "id": "CL-036",
+   "date": "2026-12-18",
+   "change": "Released v1.8 with the Dec. 16 master plan funding direction and updated North Bridge schedule.",
+   "rows": "Release"
+  },
+  {
+   "id": "CL-035",
+   "date": "2026-12-18",
+   "change": "Recorded the Dec. 16 direction to return with master plan funding options (S-101). Reconciled action agenda numbering and tracker. Updated North Bridge expected completion to early 2027 (S-102).",
+   "rows": "R25, GR-N01, R44"
+  },
+  {
+   "id": "CL-034",
+   "date": "2026-12-14",
+   "change": "Added the Google Search Console verification file to the public site.",
+   "rows": "Public site only"
+  },
+  {
+   "id": "CL-033",
+   "date": "2026-12-14",
+   "change": "Enabled search indexing for the published v1.7.2 site. Added a sitemap, 76 project pages, pre-rendered tab content, canonical URLs, social metadata and Dataset markup.",
+   "rows": "Public site only"
+  },
+  {
+   "id": "CL-032",
+   "date": "2026-12-14",
+   "change": "Added the Dec. 11, 2026 BCC strategic planning retreat agenda packet (new source S-100). Recorded the 2026 Siesta Key objective shown 100% complete and the draft 2027 policy agenda list with no Siesta Key item; draft 2027 action dates and Amendment 3 indicators for the master plan, Midnight Pass permitting and surveys, and Siesta Beach hurricane recovery; South Siesta coastal engineering contract negotiations; beach bus stop quotes; and the $2.1M Avenida del Norte federal request. Added N-29 (Feb. 12, 2027 Barrier Island Workshop) and N-30 (Breeze Transit optimization analysis).",
+   "rows": "N-12, R25, R21, N-21, R20, R19, R43, R03, N-17, N-11; new N-29, N-30; What's Happening; Dashboard; Cover; Sources"
+  },
   {
    "id": "CL-031",
    "date": "2026-12-11",
